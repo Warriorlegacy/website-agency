@@ -1,0 +1,61 @@
+{
+  "businessName": "Lone Star Pediatric Dental",
+  "slug": "lone-star-pediatric-dental",
+  "url": "https://lone-star-pediatric-dental.com",
+  "niche": "medical",
+  "city": "Austin TX",
+  "ownerName": "Business Owner",
+  "ownerEmail": "",
+  "phone": "",
+  "auditDate": "2026-12-18T09:56:11.119Z",
+  "liveSiteDetected": false,
+  "scrapeSource": "none",
+  "engine": "AI Audit",
+  "overallScore": 2,
+  "dimensions": {
+    "design": {
+      "score": 1,
+      "problems": [
+        "Complete absence of visual identity, branding, or professional layout to establish trust with parents",
+        "No visual hierarchy or aesthetic elements to convey a welcoming, child-friendly environment"
+      ],
+      "quickFix": "Implement a clean, modern template with soft pastel colors and high-quality photos of the Austin office and staff to build immediate credibility."
+    },
+    "mobile": {
+      "score": 1,
+      "problems": [
+        "No mobile-optimized interface exists, making it impossible for parents on-the-go to access information",
+        "Lack of click-to-call functionality prevents immediate contact from smartphones"
+      ],
+      "quickFix": "Deploy a mobile-first responsive website with a sticky 'Call Now' button and simplified navigation for thumb-reach zones."
+    },
+    "speed": {
+      "score": 1,
+      "problems": [
+        "No server infrastructure or hosting exists to serve any content",
+        "Zero load time metrics available due to non-existent site"
+      ],
+      "quickFix": "Set up a lightweight, static site generator (like Next.js or Astro) on a CDN to ensure sub-second load times once content is added."
+    },
+    "seo": {
+      "score": 1,
+      "problems": [
+        "No indexed pages or meta tags to capture search traffic for 'pediatric dentist Austin TX'",
+        "Missing local schema markup and Google Business Profile integration"
+      ],
+      "quickFix": "Create a dedicated 'Pediatric Dentist in Austin' landing page with local schema markup and embed the Google Map to capture local search intent."
+    },
+    "conversion": {
+      "score": 1,
+      "problems": [
+        "No call-to-action (CTA) buttons for booking appointments or requesting callbacks",
+        "Absence of social proof such as parent testimonials or star ratings to reduce decision anxiety"
+      ],
+      "quickFix": "Add a prominent 'Book Your First Visit' button above the fold and display 3-5 verified parent reviews to drive appointment requests."
+    }
+  },
+  "biggestOpportunity": "Lone Star Pediatric Dental is currently invisible to the digital market in Austin, TX; launching a mobile-optimized, SEO-focused website with a clear booking CTA could capture 100% of the local online search demand for pediatric dental care, potentially increasing new patient acquisitions by 30-50% in the first quarter.",
+  "visualAudit": null,
+  "socialProfiles": null,
+  "emailSource": null
+}

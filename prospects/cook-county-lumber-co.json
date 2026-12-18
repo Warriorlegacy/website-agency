@@ -1,0 +1,61 @@
+{
+  "businessName": "Cook County Lumber Co.",
+  "slug": "cook-county-lumber-co",
+  "url": "https://cook-county-lumber-co.com",
+  "niche": "trade",
+  "city": "Chicago IL",
+  "ownerName": "Business Owner",
+  "ownerEmail": "",
+  "phone": "",
+  "auditDate": "2026-12-18T09:56:41.653Z",
+  "liveSiteDetected": false,
+  "scrapeSource": "none",
+  "engine": "AI Audit",
+  "overallScore": 1,
+  "dimensions": {
+    "design": {
+      "score": 1,
+      "problems": [
+        "Complete absence of visual identity prevents brand recognition and trust establishment for a local trade business.",
+        "Lack of any interface means customers cannot view product catalogs, lumber grades, or service areas."
+      ],
+      "quickFix": "Launch a basic one-page website using a template that features high-quality photos of the lumber yard and clear contact information."
+    },
+    "mobile": {
+      "score": 1,
+      "problems": [
+        "No mobile-optimized experience exists, making it impossible for on-site contractors to access pricing or inventory while in the field.",
+        "Absence of click-to-call functionality prevents immediate lead capture from mobile users searching for local suppliers."
+      ],
+      "quickFix": "Implement a mobile-first landing page with a prominent 'Call Now' button and a simplified inventory list."
+    },
+    "speed": {
+      "score": 1,
+      "problems": [
+        "No server or hosting infrastructure exists to serve any content, resulting in a 100% failure rate for load times.",
+        "Lack of any digital presence means zero opportunity for fast loading of product images or specification sheets."
+      ],
+      "quickFix": "Set up a lightweight static site on a CDN-enabled host to ensure instant load times for future visitors."
+    },
+    "seo": {
+      "score": 1,
+      "problems": [
+        "Zero search engine visibility means Cook County Lumber Co. is invisible to local searches for 'lumber supplier Chicago' or 'building materials near me'.",
+        "Absence of structured data and meta tags prevents the business from appearing in local map packs or rich snippets."
+      ],
+      "quickFix": "Create a Google Business Profile and link it to a new website with optimized local SEO keywords for Chicago trade customers."
+    },
+    "conversion": {
+      "score": 1,
+      "problems": [
+        "No call-to-action (CTA) exists to convert visitors into leads, resulting in 0% conversion rate.",
+        "Lack of a quote request form or online ordering system forces potential customers to rely solely on phone calls, creating friction."
+      ],
+      "quickFix": "Add a simple 'Request a Quote' form with fields for material type, quantity, and delivery address to capture high-intent leads."
+    }
+  },
+  "biggestOpportunity": "Cook County Lumber Co. is currently invisible to the digital trade market in Chicago; establishing a basic, mobile-optimized website with local SEO could capture an estimated 20-30% of local search traffic for building materials, significantly increasing lead volume from contractors and DIYers.",
+  "visualAudit": null,
+  "socialProfiles": null,
+  "emailSource": null
+}

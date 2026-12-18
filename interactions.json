@@ -41277,5 +41277,319 @@
     "direction": "internal",
     "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
     "timestamp": "2026-12-18T07:28:51.380Z"
+  },
+  {
+    "lead_slug": "la-palapa",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-18T09:55:57.338Z"
+  },
+  {
+    "lead_slug": "thundercloud-subs",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-18T09:55:57.875Z"
+  },
+  {
+    "lead_slug": "clark-street-dog",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-18T09:55:58.128Z"
+  },
+  {
+    "lead_slug": "lou-malnatis-pizzeria",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-18T09:55:58.391Z"
+  },
+  {
+    "lead_slug": "austin-dental-works",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-18T09:55:58.677Z"
+  },
+  {
+    "lead_slug": "hammons-family-dental",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-18T09:55:58.946Z"
+  },
+  {
+    "lead_slug": "fastbraces",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-18T09:55:59.225Z"
+  },
+  {
+    "lead_slug": "lincoln-square-orthodontics",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-18T09:55:59.477Z"
+  },
+  {
+    "lead_slug": "becker-roofing-company",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-18T09:55:59.764Z"
+  },
+  {
+    "lead_slug": "krosno-inc",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-18T09:56:00.571Z"
+  },
+  {
+    "lead_slug": "smiles-by-dentistry",
+    "action": "audit",
+    "channel": "system",
+    "result": "Score: 5.4/10",
+    "timestamp": "2026-12-18T09:56:03.613Z"
+  },
+  {
+    "lead_slug": "smiles-by-dentistry",
+    "action": "generate_mvp",
+    "channel": "system",
+    "result": "/demos/smiles-by-dentistry/index.html",
+    "timestamp": "2026-12-18T09:56:03.636Z"
+  },
+  {
+    "lead_slug": "smiles-by-dentistry",
+    "action": "draft_outreach",
+    "channel": "system",
+    "timestamp": "2026-12-18T09:56:08.425Z"
+  },
+  {
+    "lead_slug": "smiles-by-dentistry",
+    "channel": "email",
+    "direction": "outbound",
+    "action": "send_email",
+    "provider": "smtp",
+    "messageId": "smtp-1797587769336",
+    "to": "error-lite+49f7@duckduckgo.com",
+    "subject": "Quick redesign idea for Smiles by Dentistry",
+    "timestamp": "2026-12-18T09:56:09.342Z"
+  },
+  {
+    "lead_slug": "smiles-by-dentistry",
+    "action": "send_email",
+    "channel": "email",
+    "direction": "outbound",
+    "provider": "smtp",
+    "timestamp": "2026-12-18T09:56:09.354Z"
+  },
+  {
+    "lead_slug": "lone-star-pediatric-dental",
+    "action": "audit",
+    "channel": "system",
+    "result": "Score: 2/10",
+    "timestamp": "2026-12-18T09:56:11.125Z"
+  },
+  {
+    "lead_slug": "lone-star-pediatric-dental",
+    "action": "generate_mvp",
+    "channel": "system",
+    "result": "/demos/lone-star-pediatric-dental/index.html",
+    "timestamp": "2026-12-18T09:56:11.148Z"
+  },
+  {
+    "lead_slug": "lone-star-pediatric-dental",
+    "action": "draft_outreach",
+    "channel": "system",
+    "timestamp": "2026-12-18T09:56:16.039Z"
+  },
+  {
+    "lead_slug": "lone-star-pediatric-dental",
+    "channel": "email",
+    "direction": "outbound",
+    "action": "send_email",
+    "provider": "smtp",
+    "messageId": "smtp-1797587777384",
+    "to": "error-lite+49f7@duckduckgo.com",
+    "subject": "Quick redesign idea for Lone Star Pediatric Dental",
+    "timestamp": "2026-12-18T09:56:17.390Z"
+  },
+  {
+    "lead_slug": "lone-star-pediatric-dental",
+    "action": "send_email",
+    "channel": "email",
+    "direction": "outbound",
+    "provider": "smtp",
+    "timestamp": "2026-12-18T09:56:17.400Z"
+  },
+  {
+    "lead_slug": "epic-smiles-miami",
+    "action": "audit",
+    "channel": "system",
+    "result": "Score: 2/10",
+    "timestamp": "2026-12-18T09:56:19.065Z"
+  },
+  {
+    "lead_slug": "epic-smiles-miami",
+    "action": "generate_mvp",
+    "channel": "system",
+    "result": "/demos/epic-smiles-miami/index.html",
+    "timestamp": "2026-12-18T09:56:19.088Z"
+  },
+  {
+    "lead_slug": "epic-smiles-miami",
+    "action": "draft_outreach",
+    "channel": "system",
+    "timestamp": "2026-12-18T09:56:23.310Z"
+  },
+  {
+    "lead_slug": "epic-smiles-miami",
+    "channel": "email",
+    "direction": "outbound",
+    "action": "send_email",
+    "provider": "smtp",
+    "messageId": "smtp-1797587784076",
+    "to": "error-lite+9318@duckduckgo.com",
+    "subject": "Quick redesign idea for Epic Smiles Miami",
+    "timestamp": "2026-12-18T09:56:24.082Z"
+  },
+  {
+    "lead_slug": "epic-smiles-miami",
+    "action": "send_email",
+    "channel": "email",
+    "direction": "outbound",
+    "provider": "smtp",
+    "timestamp": "2026-12-18T09:56:24.094Z"
+  },
+  {
+    "lead_slug": "minnihan-painting",
+    "action": "audit",
+    "channel": "system",
+    "result": "Score: 4/10",
+    "timestamp": "2026-12-18T09:56:27.814Z"
+  },
+  {
+    "lead_slug": "minnihan-painting",
+    "action": "generate_mvp",
+    "channel": "system",
+    "result": "/demos/minnihan-painting/index.html",
+    "timestamp": "2026-12-18T09:56:27.836Z"
+  },
+  {
+    "lead_slug": "minnihan-painting",
+    "action": "draft_outreach",
+    "channel": "system",
+    "timestamp": "2026-12-18T09:56:31.963Z"
+  },
+  {
+    "lead_slug": "minnihan-painting",
+    "channel": "email",
+    "direction": "outbound",
+    "action": "send_email",
+    "provider": "smtp",
+    "messageId": "smtp-1797587792832",
+    "to": "error-lite+49f7@duckduckgo.com",
+    "subject": "Quick redesign idea for Minnihan Painting",
+    "timestamp": "2026-12-18T09:56:32.838Z"
+  },
+  {
+    "lead_slug": "minnihan-painting",
+    "action": "send_email",
+    "channel": "email",
+    "direction": "outbound",
+    "provider": "smtp",
+    "timestamp": "2026-12-18T09:56:32.848Z"
+  },
+  {
+    "lead_slug": "chicago-cooling-heating-refrigeration",
+    "action": "audit",
+    "channel": "system",
+    "result": "Score: 3/10",
+    "timestamp": "2026-12-18T09:56:34.558Z"
+  },
+  {
+    "lead_slug": "chicago-cooling-heating-refrigeration",
+    "action": "generate_mvp",
+    "channel": "system",
+    "result": "/demos/chicago-cooling-heating-refrigeration/index.html",
+    "timestamp": "2026-12-18T09:56:34.582Z"
+  },
+  {
+    "lead_slug": "chicago-cooling-heating-refrigeration",
+    "action": "draft_outreach",
+    "channel": "system",
+    "timestamp": "2026-12-18T09:56:39.242Z"
+  },
+  {
+    "lead_slug": "chicago-cooling-heating-refrigeration",
+    "channel": "email",
+    "direction": "outbound",
+    "action": "send_email",
+    "provider": "smtp",
+    "messageId": "smtp-1797587800042",
+    "to": "error-lite+49f7@duckduckgo.com",
+    "subject": "Quick redesign idea for Chicago Cooling Heating & Refrigeration",
+    "timestamp": "2026-12-18T09:56:40.048Z"
+  },
+  {
+    "lead_slug": "chicago-cooling-heating-refrigeration",
+    "action": "send_email",
+    "channel": "email",
+    "direction": "outbound",
+    "provider": "smtp",
+    "timestamp": "2026-12-18T09:56:40.059Z"
+  },
+  {
+    "lead_slug": "cook-county-lumber-co",
+    "action": "audit",
+    "channel": "system",
+    "result": "Score: 1/10",
+    "timestamp": "2026-12-18T09:56:41.660Z"
+  },
+  {
+    "lead_slug": "cook-county-lumber-co",
+    "action": "generate_mvp",
+    "channel": "system",
+    "result": "/demos/cook-county-lumber-co/index.html",
+    "timestamp": "2026-12-18T09:56:41.683Z"
+  },
+  {
+    "lead_slug": "cook-county-lumber-co",
+    "action": "draft_outreach",
+    "channel": "system",
+    "timestamp": "2026-12-18T09:56:46.306Z"
+  },
+  {
+    "lead_slug": "cook-county-lumber-co",
+    "channel": "email",
+    "direction": "outbound",
+    "action": "send_email",
+    "provider": "smtp",
+    "messageId": "smtp-1797587807059",
+    "to": "error-lite+49f7@duckduckgo.com",
+    "subject": "Quick redesign idea for Cook County Lumber Co.",
+    "timestamp": "2026-12-18T09:56:47.065Z"
+  },
+  {
+    "lead_slug": "cook-county-lumber-co",
+    "action": "send_email",
+    "channel": "email",
+    "direction": "outbound",
+    "provider": "smtp",
+    "timestamp": "2026-12-18T09:56:47.076Z"
   }
 ]

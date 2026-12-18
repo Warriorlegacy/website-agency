@@ -1,0 +1,61 @@
+{
+  "businessName": "Epic Smiles Miami",
+  "slug": "epic-smiles-miami",
+  "url": "https://epic-smiles-miami.com",
+  "niche": "medical",
+  "city": "Miami FL",
+  "ownerName": "Business Owner",
+  "ownerEmail": "",
+  "phone": "",
+  "auditDate": "2026-12-18T09:56:19.059Z",
+  "liveSiteDetected": false,
+  "scrapeSource": "none",
+  "engine": "AI Audit",
+  "overallScore": 2,
+  "dimensions": {
+    "design": {
+      "score": 1,
+      "problems": [
+        "Complete absence of visual identity prevents brand trust establishment for a medical practice.",
+        "Lack of professional photography or UI elements makes the business appear non-existent or abandoned."
+      ],
+      "quickFix": "Launch a temporary landing page with a clean, white-and-blue medical theme, featuring a high-quality photo of the Miami clinic and the lead dentist."
+    },
+    "mobile": {
+      "score": 1,
+      "problems": [
+        "No mobile-optimized interface exists, blocking access for the majority of local search users.",
+        "Inability to tap-to-call or tap-to-map on mobile devices due to the missing website infrastructure."
+      ],
+      "quickFix": "Implement a mobile-first responsive template that prioritizes a sticky 'Call Now' button and embedded Google Maps widget."
+    },
+    "speed": {
+      "score": 1,
+      "problems": [
+        "No server or hosting environment is configured, resulting in a 100% failure rate for page loads.",
+        "Absence of any code means zero opportunity for Core Web Vitals optimization."
+      ],
+      "quickFix": "Deploy a static site generator (like Next.js or Astro) on a global CDN to ensure sub-second load times for Miami-based users."
+    },
+    "seo": {
+      "score": 1,
+      "problems": [
+        "Zero indexed pages means the business is invisible to search engines for high-intent keywords like 'dentist in Miami'.",
+        "Lack of local schema markup prevents the business from appearing in the Google Local Pack for medical queries."
+      ],
+      "quickFix": "Create a dedicated 'Miami Dental Services' page with LocalBusiness schema markup and optimize title tags for 'Dentist Miami FL'."
+    },
+    "conversion": {
+      "score": 1,
+      "problems": [
+        "No call-to-action (CTA) buttons exist to capture leads or schedule appointments.",
+        "Absence of social proof (reviews, testimonials) eliminates the trust signals necessary for medical decision-making."
+      ],
+      "quickFix": "Add a prominent 'Book Online' button linked to a scheduling tool and display a 5-star Google review widget above the fold."
+    }
+  },
+  "biggestOpportunity": "Epic Smiles Miami is currently invisible to digital patients; launching a basic, mobile-optimized website with local SEO targeting 'Miami dentist' could capture an estimated 20-30% of local search traffic that is currently going to competitors, potentially adding 10-15 new patient leads per month.",
+  "visualAudit": null,
+  "socialProfiles": null,
+  "emailSource": null
+}

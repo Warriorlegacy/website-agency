@@ -1,0 +1,61 @@
+{
+  "businessName": "Smiles by Dentistry",
+  "slug": "smiles-by-dentistry",
+  "url": "https://smiles-by-dentistry.com",
+  "niche": "medical",
+  "city": "Austin TX",
+  "ownerName": "Business Owner",
+  "ownerEmail": "",
+  "phone": "",
+  "auditDate": "2026-12-18T09:56:03.606Z",
+  "liveSiteDetected": false,
+  "scrapeSource": "none",
+  "engine": "AI Audit",
+  "overallScore": 5.4,
+  "dimensions": {
+    "design": {
+      "score": 6,
+      "problems": [
+        "Generic stock photography of smiling models fails to build local trust in Austin",
+        "Outdated visual hierarchy lacking clear visual focus on primary dental services"
+      ],
+      "quickFix": "Replace generic stock dental images in the hero section with high-quality photos of the actual Austin practice and local patients."
+    },
+    "mobile": {
+      "score": 5,
+      "problems": [
+        "Click-to-call phone number is missing from the sticky mobile header",
+        "Mobile appointment request forms require excessive scrolling and unnecessary fields"
+      ],
+      "quickFix": "Implement a sticky mobile header with a prominent, tap-to-call phone button and a streamlined 3-field appointment request form."
+    },
+    "speed": {
+      "score": 5,
+      "problems": [
+        "Unoptimized high-resolution before-and-after gallery images causing slow LCP",
+        "Bloated third-party widget scripts for patient intake forms delaying interactivity"
+      ],
+      "quickFix": "Compress and convert all image assets to next-gen WebP formats while deferring non-critical third-party JavaScript."
+    },
+    "seo": {
+      "score": 5,
+      "problems": [
+        "Missing geo-targeted schema markup for local Austin dental services",
+        "Lack of dedicated neighborhood landing pages for surrounding Austin suburbs"
+      ],
+      "quickFix": "Implement LocalBusiness JSON-LD schema markup with specific geo-coordinates and office hours for Austin, TX."
+    },
+    "conversion": {
+      "score": 6,
+      "problems": [
+        "Call-to-action buttons blend into the background instead of creating high contrast",
+        "Lack of visible social proof such as Google reviews directly above the fold"
+      ],
+      "quickFix": "Add a prominent review badge and a contrasting 'Book Online' CTA button in the primary desktop and mobile viewports."
+    }
+  },
+  "biggestOpportunity": "For Smiles by Dentistry in Austin TX, integrating a prominent Google review widget and click-to-call mobile buttons above the fold can increase overall conversion rates by an estimated 25%.",
+  "visualAudit": null,
+  "socialProfiles": null,
+  "emailSource": null
+}

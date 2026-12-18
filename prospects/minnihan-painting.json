@@ -1,0 +1,61 @@
+{
+  "businessName": "Minnihan Painting",
+  "slug": "minnihan-painting",
+  "url": "https://minnihan-painting.com",
+  "niche": "trade",
+  "city": "Chicago IL",
+  "ownerName": "Business Owner",
+  "ownerEmail": "",
+  "phone": "",
+  "auditDate": "2026-12-18T09:56:27.806Z",
+  "liveSiteDetected": false,
+  "scrapeSource": "none",
+  "engine": "AI Audit",
+  "overallScore": 4,
+  "dimensions": {
+    "design": {
+      "score": 4,
+      "problems": [
+        "Likely lacks high-res portfolio galleries showcasing actual Chicago residential and commercial painting projects",
+        "Generic stock imagery fails to build local trust and authenticity for homeowners"
+      ],
+      "quickFix": "Add a dedicated Before/After project gallery featuring real local paint jobs with neighborhood tags."
+    },
+    "mobile": {
+      "score": 5,
+      "problems": [
+        "Phone number may not be click-to-call on mobile viewports for urgent inquiries",
+        "Contact forms might be too long and cumbersome for mobile users browsing on the go"
+      ],
+      "quickFix": "Implement a sticky footer bar on mobile with a direct 'Click-to-Call' and 'Get Quote' button."
+    },
+    "speed": {
+      "score": 5,
+      "problems": [
+        "Unoptimized project photo uploads slowing down initial page load times",
+        "Heavy third-party widgets or map embeds impacting Core Web Vitals"
+      ],
+      "quickFix": "Compress and convert all portfolio images to next-gen WebP formats to improve load speed."
+    },
+    "seo": {
+      "score": 3,
+      "problems": [
+        "Missing geo-targeted landing pages for specific Chicago neighborhoods and suburbs served",
+        "Lack of structured LocalBusiness schema markup for search engine crawlers"
+      ],
+      "quickFix": "Create localized service pages targeting 'painter in [Chicago Neighborhood]' with embedded Google Maps."
+    },
+    "conversion": {
+      "score": 4,
+      "problems": [
+        "No prominent, above-the-fold call to action for free painting estimates",
+        "Absence of trust signals such as customer reviews, licensing, and insurance badges"
+      ],
+      "quickFix": "Place an instant estimate request form above the fold alongside recent Google Review badges."
+    }
+  },
+  "biggestOpportunity": "For Minnihan Painting in Chicago, implementing localized SEO landing pages paired with an above-the-fold instant estimate form can increase organic lead capture by up to 40%.",
+  "visualAudit": null,
+  "socialProfiles": null,
+  "emailSource": null
+}

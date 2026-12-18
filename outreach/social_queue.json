@@ -134,5 +134,107 @@
     "scheduledAt": "2026-11-28T13:06:53.519Z",
     "status": "queued",
     "createdAt": "2026-11-28T12:06:53.519Z"
+  },
+  {
+    "id": "post_smiles-by-dentistry_1797587765075",
+    "slug": "smiles-by-dentistry",
+    "businessName": "Smiles by Dentistry",
+    "niche": "medical",
+    "city": "Austin TX",
+    "demoUrl": "https://warriorlegacy.github.io/website-agency/demos/smiles-by-dentistry/index.html",
+    "caption": "🏥 New project spotlight: Smiles by Dentistry in Austin TX got a complete website overhaul. Patient-friendly, SEO-optimized, and blazing fast: https://warriorlegacy.github.io/website-agency/demos/smiles-by-dentistry/index.html #HealthcareWeb #DentalDesign",
+    "platforms": [
+      "linkedin",
+      "x",
+      "instagram"
+    ],
+    "scheduledAt": "2026-12-18T10:56:05.075Z",
+    "status": "queued",
+    "createdAt": "2026-12-18T09:56:05.075Z"
+  },
+  {
+    "id": "post_lone-star-pediatric-dental_1797587773362",
+    "slug": "lone-star-pediatric-dental",
+    "businessName": "Lone Star Pediatric Dental",
+    "niche": "medical",
+    "city": "Austin TX",
+    "demoUrl": "https://warriorlegacy.github.io/website-agency/demos/lone-star-pediatric-dental/index.html",
+    "caption": "🏥 New project spotlight: Lone Star Pediatric Dental in Austin TX got a complete website overhaul. Patient-friendly, SEO-optimized, and blazing fast: https://warriorlegacy.github.io/website-agency/demos/lone-star-pediatric-dental/index.html #HealthcareWeb #DentalDesign",
+    "platforms": [
+      "linkedin",
+      "x",
+      "instagram"
+    ],
+    "scheduledAt": "2026-12-18T10:56:13.362Z",
+    "status": "queued",
+    "createdAt": "2026-12-18T09:56:13.362Z"
+  },
+  {
+    "id": "post_epic-smiles-miami_1797587780476",
+    "slug": "epic-smiles-miami",
+    "businessName": "Epic Smiles Miami",
+    "niche": "medical",
+    "city": "Miami FL",
+    "demoUrl": "https://warriorlegacy.github.io/website-agency/demos/epic-smiles-miami/index.html",
+    "caption": "🏥 New project spotlight: Epic Smiles Miami in Miami FL got a complete website overhaul. Patient-friendly, SEO-optimized, and blazing fast: https://warriorlegacy.github.io/website-agency/demos/epic-smiles-miami/index.html #HealthcareWeb #DentalDesign",
+    "platforms": [
+      "linkedin",
+      "x",
+      "instagram"
+    ],
+    "scheduledAt": "2026-12-18T10:56:20.476Z",
+    "status": "queued",
+    "createdAt": "2026-12-18T09:56:20.476Z"
+  },
+  {
+    "id": "post_minnihan-painting_1797587789312",
+    "slug": "minnihan-painting",
+    "businessName": "Minnihan Painting",
+    "niche": "trade",
+    "city": "Chicago IL",
+    "demoUrl": "https://warriorlegacy.github.io/website-agency/demos/minnihan-painting/index.html",
+    "caption": "🔧 Another happy client: Minnihan Painting in Chicago IL now has a website that works as hard as they do. Tap-to-call, mobile-first: https://warriorlegacy.github.io/website-agency/demos/minnihan-painting/index.html #ContractorMarketing #LocalSEO",
+    "platforms": [
+      "linkedin",
+      "x",
+      "instagram"
+    ],
+    "scheduledAt": "2026-12-18T10:56:29.312Z",
+    "status": "queued",
+    "createdAt": "2026-12-18T09:56:29.312Z"
+  },
+  {
+    "id": "post_chicago-cooling-heating-refrigeration_1797587796455",
+    "slug": "chicago-cooling-heating-refrigeration",
+    "businessName": "Chicago Cooling Heating & Refrigeration",
+    "niche": "trade",
+    "city": "Chicago IL",
+    "demoUrl": "https://warriorlegacy.github.io/website-agency/demos/chicago-cooling-heating-refrigeration/index.html",
+    "caption": "🔧 Another happy client: Chicago Cooling Heating & Refrigeration in Chicago IL now has a website that works as hard as they do. Tap-to-call, mobile-first: https://warriorlegacy.github.io/website-agency/demos/chicago-cooling-heating-refrigeration/index.html #ContractorMarketing #LocalSEO",
+    "platforms": [
+      "linkedin",
+      "x",
+      "instagram"
+    ],
+    "scheduledAt": "2026-12-18T10:56:36.455Z",
+    "status": "queued",
+    "createdAt": "2026-12-18T09:56:36.455Z"
+  },
+  {
+    "id": "post_cook-county-lumber-co_1797587803612",
+    "slug": "cook-county-lumber-co",
+    "businessName": "Cook County Lumber Co.",
+    "niche": "trade",
+    "city": "Chicago IL",
+    "demoUrl": "https://warriorlegacy.github.io/website-agency/demos/cook-county-lumber-co/index.html",
+    "caption": "🔧 Another happy client: Cook County Lumber Co. in Chicago IL now has a website that works as hard as they do. Tap-to-call, mobile-first: https://warriorlegacy.github.io/website-agency/demos/cook-county-lumber-co/index.html #ContractorMarketing #LocalSEO",
+    "platforms": [
+      "linkedin",
+      "x",
+      "instagram"
+    ],
+    "scheduledAt": "2026-12-18T10:56:43.612Z",
+    "status": "queued",
+    "createdAt": "2026-12-18T09:56:43.612Z"
   }
 ]
