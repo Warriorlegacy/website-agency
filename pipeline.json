@@ -1,18 +1,18 @@
 {
   "agency_name": "Apex AI Web Studio",
   "version": "1.0.0",
-  "last_updated": "2026-12-19T07:10:07.836Z",
+  "last_updated": "2026-12-19T09:30:22.873Z",
   "pipeline_summary": {
-    "total_prospects": 34,
+    "total_prospects": 35,
     "discovered": 0,
     "audited": 0,
     "demo_generated": 0,
     "outreach_drafted": 0,
-    "contacted": 6,
+    "contacted": 7,
     "meeting_scheduled": 11,
     "closed_won": 0,
     "closed_lost": 17,
-    "pipeline_value_usd": 25500
+    "pipeline_value_usd": 27000
   },
   "prospects": [
     {
@@ -714,6 +714,28 @@
       "demoPath": "/demos/cook-county-lumber-co/index.html",
       "overallScore": 1,
       "outreachPath": "/outreach/cook-county-lumber-co.md"
+    },
+    {
+      "slug": "freshworks-dental-studio",
+      "businessName": "Freshworks Dental Studio",
+      "url": "https://www.freshworksdental.com/",
+      "phone": "",
+      "address": "3864 North Lincoln Avenue, Chicago IL",
+      "city": "Chicago IL",
+      "niche": "medical",
+      "rating": null,
+      "reviewCount": null,
+      "ownerName": "Business Owner",
+      "ownerEmail": "team@freshworksdental.com",
+      "ownerEmailSource": "https://www.freshworksdental.com/",
+      "stage": "CONTACTED",
+      "source": "osm_overpass_live",
+      "opportunityHook": "Website returned HTTP 403",
+      "createdAt": "2026-12-19T09:29:18.392Z",
+      "lastAction": "2026-12-19T09:30:22.864Z",
+      "demoPath": "/demos/freshworks-dental-studio/index.html",
+      "overallScore": 4,
+      "outreachPath": "/outreach/freshworks-dental-studio.md"
     }
   ]
 }

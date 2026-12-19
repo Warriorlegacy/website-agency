@@ -236,5 +236,22 @@
     "scheduledAt": "2026-12-18T10:56:43.612Z",
     "status": "queued",
     "createdAt": "2026-12-18T09:56:43.612Z"
+  },
+  {
+    "id": "post_freshworks-dental-studio_1797672619546",
+    "slug": "freshworks-dental-studio",
+    "businessName": "Freshworks Dental Studio",
+    "niche": "medical",
+    "city": "Chicago IL",
+    "demoUrl": "https://warriorlegacy.github.io/website-agency/demos/freshworks-dental-studio/index.html",
+    "caption": "🏥 New project spotlight: Freshworks Dental Studio in Chicago IL got a complete website overhaul. Patient-friendly, SEO-optimized, and blazing fast: https://warriorlegacy.github.io/website-agency/demos/freshworks-dental-studio/index.html #HealthcareWeb #DentalDesign",
+    "platforms": [
+      "linkedin",
+      "x",
+      "instagram"
+    ],
+    "scheduledAt": "2026-12-19T10:30:19.546Z",
+    "status": "queued",
+    "createdAt": "2026-12-19T09:30:19.546Z"
   }
 ]
