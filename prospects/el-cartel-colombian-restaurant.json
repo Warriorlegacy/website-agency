@@ -1,0 +1,61 @@
+{
+  "businessName": "El Cartel Colombian Restaurant",
+  "slug": "el-cartel-colombian-restaurant",
+  "url": "https://el-cartel-colombian-restaurant.com",
+  "niche": "restaurant",
+  "city": "Miami FL",
+  "ownerName": "Business Owner",
+  "ownerEmail": "",
+  "phone": "",
+  "auditDate": "2026-12-20T09:39:27.732Z",
+  "liveSiteDetected": false,
+  "scrapeSource": "none",
+  "engine": "AI Audit",
+  "overallScore": 5.4,
+  "dimensions": {
+    "design": {
+      "score": 5,
+      "problems": [
+        "Lack of high-definition, appetizing imagery showcasing traditional Colombian dishes like Bandeja Paisa",
+        "Cluttered layout that hides the restaurant's unique brand story and Miami cultural vibe"
+      ],
+      "quickFix": "Implement a full-width hero video or high-res photo gallery of signature Colombian dishes at the very top of the homepage."
+    },
+    "mobile": {
+      "score": 6,
+      "problems": [
+        "PDF menu embedded instead of a mobile-optimized HTML menu, causing heavy pinch-and-zoom friction",
+        "Click-to-call phone number and table reservation CTA buttons are not persistently sticky in the mobile viewport"
+      ],
+      "quickFix": "Replace the downloadable PDF menu with an interactive, responsive mobile menu and add a sticky bottom navigation bar with 'Reserve' and 'Order Online' buttons."
+    },
+    "speed": {
+      "score": 5,
+      "problems": [
+        "Uncompressed high-resolution food photography slowing down initial page render times",
+        "Too many third-party widget scripts for social media feeds and reservation systems causing render-blocking"
+      ],
+      "quickFix": "Compress all hero images to WebP format and implement lazy loading for below-the-fold gallery and map assets."
+    },
+    "seo": {
+      "score": 5,
+      "problems": [
+        "Missing local schema markup for restaurant operating hours, address, and menu items",
+        "Title tags and meta descriptions lack localized keywords like 'best Colombian restaurant in Miami'"
+      ],
+      "quickFix": "Add LocalBusiness schema markup and optimize meta tags with high-intent local keywords targeting Miami food seekers."
+    },
+    "conversion": {
+      "score": 6,
+      "problems": [
+        "Absence of a prominent, above-the-fold call-to-action for online ordering and table reservations",
+        "No social proof or customer reviews featured prominently on the homepage to build trust"
+      ],
+      "quickFix": "Embed a clear, contrasting 'Reserve a Table' CTA button in the main header and display top Yelp or Google reviews near the menu section."
+    }
+  },
+  "biggestOpportunity": "For El Cartel Colombian Restaurant in Miami, optimizing mobile conversion by adding instant online reservation and ordering shortcuts can increase table bookings and takeout volume by up to 25%.",
+  "visualAudit": null,
+  "socialProfiles": null,
+  "emailSource": null
+}

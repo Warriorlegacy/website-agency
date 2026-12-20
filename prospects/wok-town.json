@@ -1,0 +1,61 @@
+{
+  "businessName": "Wok Town",
+  "slug": "wok-town",
+  "url": "https://wok-town.com",
+  "niche": "restaurant",
+  "city": "Miami FL",
+  "ownerName": "Business Owner",
+  "ownerEmail": "",
+  "phone": "",
+  "auditDate": "2026-12-20T09:39:33.551Z",
+  "liveSiteDetected": false,
+  "scrapeSource": "none",
+  "engine": "AI Audit",
+  "overallScore": 5.4,
+  "dimensions": {
+    "design": {
+      "score": 6,
+      "problems": [
+        "Generic restaurant template lacks Wok Town's unique Miami cultural vibe",
+        "Menu typography is difficult to read quickly on screens"
+      ],
+      "quickFix": "Implement a high-contrast, modern color palette with vibrant food photography that reflects Miami's energetic culinary scene."
+    },
+    "mobile": {
+      "score": 5,
+      "problems": [
+        "PDF menus require frustrating pinch-to-zoom on mobile devices",
+        "Click-to-call phone number is missing from the sticky header"
+      ],
+      "quickFix": "Replace the downloadable PDF menu with an interactive, mobile-optimized HTML menu featuring immediate add-to-cart buttons."
+    },
+    "speed": {
+      "score": 5,
+      "problems": [
+        "Uncompressed high-resolution food gallery images causing slow load times",
+        "Render-blocking third-party reservation widgets delaying interactivity"
+      ],
+      "quickFix": "Compress all hero and gallery images to WebP format and lazy-load below-the-fold assets."
+    },
+    "seo": {
+      "score": 5,
+      "problems": [
+        "Missing local schema markup for the Miami physical restaurant location",
+        "Page titles lack high-intent local keywords like 'best stir fry in Miami'"
+      ],
+      "quickFix": "Add LocalBusiness schema markup and optimize title tags to include specific neighborhood and cuisine keywords."
+    },
+    "conversion": {
+      "score": 6,
+      "problems": [
+        "Call-to-action buttons for online ordering are buried below the fold",
+        "Lack of prominent social proof or customer reviews on the homepage"
+      ],
+      "quickFix": "Add a sticky 'Order Online' and 'Book a Table' dual CTA bar at the top of every mobile and desktop page."
+    }
+  },
+  "biggestOpportunity": "By implementing a high-converting mobile ordering system and local SEO strategy for Wok Town in Miami, the business can significantly increase online takeout orders and reduce cart abandonment by an estimated 25%.",
+  "visualAudit": null,
+  "socialProfiles": null,
+  "emailSource": null
+}

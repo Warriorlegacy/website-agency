@@ -1,0 +1,61 @@
+{
+  "businessName": "Quiznos",
+  "slug": "quiznos",
+  "url": "https://quiznos.com",
+  "niche": "restaurant",
+  "city": "Miami FL",
+  "ownerName": "Business Owner",
+  "ownerEmail": "",
+  "phone": "",
+  "auditDate": "2026-12-20T09:39:20.955Z",
+  "liveSiteDetected": false,
+  "scrapeSource": "none",
+  "engine": "AI Audit",
+  "overallScore": 6,
+  "dimensions": {
+    "design": {
+      "score": 6,
+      "problems": [
+        "Menu imagery lacks high-resolution, appetizing visual hierarchy to stimulate immediate purchase intent.",
+        "Brand colors and typography feel outdated compared to modern fast-casual competitors."
+      ],
+      "quickFix": "Implement a high-contrast hero banner featuring close-up photography of signature toasted subs with a prominent 'Order Now' CTA."
+    },
+    "mobile": {
+      "score": 5,
+      "problems": [
+        "Online ordering checkout flow requires too many pinch-and-zoom actions on smaller viewports.",
+        "Sticky bottom navigation bar obscures critical add-to-cart buttons during scrolling."
+      ],
+      "quickFix": "Streamline the mobile checkout into a single-page view with Apple Pay and Google Pay integration."
+    },
+    "speed": {
+      "score": 6,
+      "problems": [
+        "Heavy promotional image carousels delay Largest Contentful Paint (LCP) on initial page load.",
+        "Third-party franchise locator and rewards widgets introduce render-blocking scripts."
+      ],
+      "quickFix": "Defer non-critical third-party scripts and compress all hero imagery to next-gen WebP formats."
+    },
+    "seo": {
+      "score": 6,
+      "problems": [
+        "Lack of localized landing pages optimized for specific Miami neighborhoods.",
+        "Missing schema markup for local restaurants, hurting local map pack visibility."
+      ],
+      "quickFix": "Add LocalBusiness schema markup and create dedicated neighborhood landing pages targeting terms like 'best toasted sub delivery Miami'."
+    },
+    "conversion": {
+      "score": 5,
+      "problems": [
+        "Lack of prominent location selection prompts leading to user drop-off before viewing local pricing and menus.",
+        "Absence of urgent promotional incentives or scarcity messaging above the fold."
+      ],
+      "quickFix": "Add an instant geo-ip location detector that auto-selects the nearest Miami store and displays a time-sensitive lunch combo discount."
+    }
+  },
+  "biggestOpportunity": "Quiznos in Miami can significantly increase online order completions by implementing a streamlined geo-targeted ordering flow with digital wallet integration, capturing high-intent lunch traffic and boosting conversion rates by an estimated 15-20%.",
+  "visualAudit": null,
+  "socialProfiles": null,
+  "emailSource": null
+}

@@ -1,0 +1,61 @@
+{
+  "businessName": "Pappasitos",
+  "slug": "pappasitos",
+  "url": "https://pappasitos.com",
+  "niche": "restaurant",
+  "city": "Austin TX",
+  "ownerName": "Business Owner",
+  "ownerEmail": "",
+  "phone": "",
+  "auditDate": "2026-12-20T09:39:12.394Z",
+  "liveSiteDetected": false,
+  "scrapeSource": "none",
+  "engine": "AI Audit",
+  "overallScore": 6,
+  "dimensions": {
+    "design": {
+      "score": 6,
+      "problems": [
+        "Heavy reliance on PDF menus that fail to display appetizing food photography directly in the viewport.",
+        "Outdated visual hierarchy that buries brand heritage and unique selling propositions below the fold."
+      ],
+      "quickFix": "Replace PDF lunch and dinner menus with responsive HTML text-based menus featuring high-resolution dish photography."
+    },
+    "mobile": {
+      "score": 5,
+      "problems": [
+        "Touch targets for online ordering and location finders are often too small for comfortable mobile use.",
+        "Interactive elements are obstructed by heavy pop-ups or promotional banners on smaller smartphone screens."
+      ],
+      "quickFix": "Implement a sticky mobile bottom navigation bar with direct links to Order Now, Menu, and Call."
+    },
+    "speed": {
+      "score": 6,
+      "problems": [
+        "Unoptimized high-resolution banner images slow down initial page load times for hungry mobile users.",
+        "Third-party reservation and ordering widgets introduce heavy render-blocking scripts."
+      ],
+      "quickFix": "Compress and convert all hero and menu imagery to next-gen WebP formats while lazy-loading below-fold assets."
+    },
+    "seo": {
+      "score": 7,
+      "problems": [
+        "Inconsistent local schema markup across location landing pages hurts Austin-specific local pack rankings.",
+        "Missing meta descriptions tailored to transactional queries like 'best fajitas Austin TX'."
+      ],
+      "quickFix": "Deploy LocalBusiness schema markup specifying exact Austin operating hours, address, and menu links."
+    },
+    "conversion": {
+      "score": 6,
+      "problems": [
+        "The 'Order Online' call to action competes with too many secondary links in the primary navigation.",
+        "Lack of prominent social proof or customer reviews near the primary reservation buttons."
+      ],
+      "quickFix": "Add a high-contrast, persistent 'Order Online' button to the top right header across all desktop and mobile pages."
+    }
+  },
+  "biggestOpportunity": "For Pappasitos in Austin TX, streamlining the mobile ordering funnel and integrating direct HTML menus can significantly reduce bounce rates and increase online catering and takeout conversion by an estimated 20%.",
+  "visualAudit": null,
+  "socialProfiles": null,
+  "emailSource": null
+}

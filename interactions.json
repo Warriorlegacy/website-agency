@@ -42518,5 +42518,249 @@
     "direction": "internal",
     "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
     "timestamp": "2026-12-20T07:18:49.667Z"
+  },
+  {
+    "lead_slug": "la-palapa",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-20T09:39:02.134Z"
+  },
+  {
+    "lead_slug": "chinatown",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-20T09:39:02.377Z"
+  },
+  {
+    "lead_slug": "thundercloud-subs",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-20T09:39:02.653Z"
+  },
+  {
+    "lead_slug": "clark-street-dog",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-20T09:39:02.918Z"
+  },
+  {
+    "lead_slug": "lou-malnatis-pizzeria",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-20T09:39:03.158Z"
+  },
+  {
+    "lead_slug": "austin-dental-works",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-20T09:39:03.398Z"
+  },
+  {
+    "lead_slug": "hammons-family-dental",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-20T09:39:03.639Z"
+  },
+  {
+    "lead_slug": "fastbraces",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-20T09:39:03.899Z"
+  },
+  {
+    "lead_slug": "lincoln-square-orthodontics",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-20T09:39:04.189Z"
+  },
+  {
+    "lead_slug": "becker-roofing-company",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-20T09:39:04.470Z"
+  },
+  {
+    "lead_slug": "krosno-inc",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-20T09:39:05.348Z"
+  },
+  {
+    "lead_slug": "pappasitos",
+    "action": "audit",
+    "channel": "system",
+    "result": "Score: 6/10",
+    "timestamp": "2026-12-20T09:39:12.404Z"
+  },
+  {
+    "lead_slug": "pappasitos",
+    "action": "generate_mvp",
+    "channel": "system",
+    "result": "/demos/pappasitos/index.html",
+    "timestamp": "2026-12-20T09:39:12.433Z"
+  },
+  {
+    "lead_slug": "pappasitos",
+    "action": "draft_outreach",
+    "channel": "system",
+    "timestamp": "2026-12-20T09:39:15.763Z"
+  },
+  {
+    "lead_slug": "pappasitos",
+    "channel": "email",
+    "direction": "outbound",
+    "action": "send_email",
+    "provider": "smtp",
+    "messageId": "smtp-1797759556926",
+    "to": "error-lite+49f7@duckduckgo.com",
+    "subject": "Quick redesign idea for Pappasitos",
+    "timestamp": "2026-12-20T09:39:16.934Z"
+  },
+  {
+    "lead_slug": "pappasitos",
+    "action": "send_email",
+    "channel": "email",
+    "direction": "outbound",
+    "provider": "smtp",
+    "timestamp": "2026-12-20T09:39:16.947Z"
+  },
+  {
+    "lead_slug": "quiznos",
+    "action": "audit",
+    "channel": "system",
+    "result": "Score: 6/10",
+    "timestamp": "2026-12-20T09:39:20.963Z"
+  },
+  {
+    "lead_slug": "quiznos",
+    "action": "generate_mvp",
+    "channel": "system",
+    "result": "/demos/quiznos/index.html",
+    "timestamp": "2026-12-20T09:39:20.995Z"
+  },
+  {
+    "lead_slug": "quiznos",
+    "action": "draft_outreach",
+    "channel": "system",
+    "timestamp": "2026-12-20T09:39:24.438Z"
+  },
+  {
+    "lead_slug": "quiznos",
+    "channel": "email",
+    "direction": "outbound",
+    "action": "send_email",
+    "provider": "smtp",
+    "messageId": "smtp-1797759565399",
+    "to": "error-lite+49f7@duckduckgo.com",
+    "subject": "Quick redesign idea for Quiznos",
+    "timestamp": "2026-12-20T09:39:25.410Z"
+  },
+  {
+    "lead_slug": "quiznos",
+    "action": "send_email",
+    "channel": "email",
+    "direction": "outbound",
+    "provider": "smtp",
+    "timestamp": "2026-12-20T09:39:25.424Z"
+  },
+  {
+    "lead_slug": "el-cartel-colombian-restaurant",
+    "action": "audit",
+    "channel": "system",
+    "result": "Score: 5.4/10",
+    "timestamp": "2026-12-20T09:39:27.741Z"
+  },
+  {
+    "lead_slug": "el-cartel-colombian-restaurant",
+    "action": "generate_mvp",
+    "channel": "system",
+    "result": "/demos/el-cartel-colombian-restaurant/index.html",
+    "timestamp": "2026-12-20T09:39:27.772Z"
+  },
+  {
+    "lead_slug": "el-cartel-colombian-restaurant",
+    "action": "draft_outreach",
+    "channel": "system",
+    "timestamp": "2026-12-20T09:39:30.996Z"
+  },
+  {
+    "lead_slug": "el-cartel-colombian-restaurant",
+    "channel": "email",
+    "direction": "outbound",
+    "action": "send_email",
+    "provider": "smtp",
+    "messageId": "smtp-1797759571594",
+    "to": "error-lite+49f7@duckduckgo.com",
+    "subject": "Quick redesign idea for El Cartel Colombian Restaurant",
+    "timestamp": "2026-12-20T09:39:31.602Z"
+  },
+  {
+    "lead_slug": "el-cartel-colombian-restaurant",
+    "action": "send_email",
+    "channel": "email",
+    "direction": "outbound",
+    "provider": "smtp",
+    "timestamp": "2026-12-20T09:39:31.616Z"
+  },
+  {
+    "lead_slug": "wok-town",
+    "action": "audit",
+    "channel": "system",
+    "result": "Score: 5.4/10",
+    "timestamp": "2026-12-20T09:39:33.559Z"
+  },
+  {
+    "lead_slug": "wok-town",
+    "action": "generate_mvp",
+    "channel": "system",
+    "result": "/demos/wok-town/index.html",
+    "timestamp": "2026-12-20T09:39:33.591Z"
+  },
+  {
+    "lead_slug": "wok-town",
+    "action": "draft_outreach",
+    "channel": "system",
+    "timestamp": "2026-12-20T09:39:37.142Z"
+  },
+  {
+    "lead_slug": "wok-town",
+    "channel": "email",
+    "direction": "outbound",
+    "action": "send_email",
+    "provider": "smtp",
+    "messageId": "smtp-1797759577758",
+    "to": "error-lite+49f7@duckduckgo.com",
+    "subject": "Quick redesign idea for Wok Town",
+    "timestamp": "2026-12-20T09:39:37.765Z"
+  },
+  {
+    "lead_slug": "wok-town",
+    "action": "send_email",
+    "channel": "email",
+    "direction": "outbound",
+    "provider": "smtp",
+    "timestamp": "2026-12-20T09:39:37.779Z"
   }
 ]

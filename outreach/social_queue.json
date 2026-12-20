@@ -253,5 +253,73 @@
     "scheduledAt": "2026-12-19T10:30:19.546Z",
     "status": "queued",
     "createdAt": "2026-12-19T09:30:19.546Z"
+  },
+  {
+    "id": "post_pappasitos_1797759553137",
+    "slug": "pappasitos",
+    "businessName": "Pappasitos",
+    "niche": "restaurant",
+    "city": "Austin TX",
+    "demoUrl": "https://warriorlegacy.github.io/website-agency/demos/pappasitos/index.html",
+    "caption": "🍽️ Just built a modern website redesign for Pappasitos in Austin TX! Mobile-first, fast, and designed to convert. Check it out: https://warriorlegacy.github.io/website-agency/demos/pappasitos/index.html #WebDesign #RestaurantMarketing",
+    "platforms": [
+      "linkedin",
+      "x",
+      "instagram"
+    ],
+    "scheduledAt": "2026-12-20T10:39:13.137Z",
+    "status": "queued",
+    "createdAt": "2026-12-20T09:39:13.137Z"
+  },
+  {
+    "id": "post_quiznos_1797759561925",
+    "slug": "quiznos",
+    "businessName": "Quiznos",
+    "niche": "restaurant",
+    "city": "Miami FL",
+    "demoUrl": "https://warriorlegacy.github.io/website-agency/demos/quiznos/index.html",
+    "caption": "🍽️ Just built a modern website redesign for Quiznos in Miami FL! Mobile-first, fast, and designed to convert. Check it out: https://warriorlegacy.github.io/website-agency/demos/quiznos/index.html #WebDesign #RestaurantMarketing",
+    "platforms": [
+      "linkedin",
+      "x",
+      "instagram"
+    ],
+    "scheduledAt": "2026-12-20T10:39:21.925Z",
+    "status": "queued",
+    "createdAt": "2026-12-20T09:39:21.925Z"
+  },
+  {
+    "id": "post_el-cartel-colombian-restaurant_1797759568634",
+    "slug": "el-cartel-colombian-restaurant",
+    "businessName": "El Cartel Colombian Restaurant",
+    "niche": "restaurant",
+    "city": "Miami FL",
+    "demoUrl": "https://warriorlegacy.github.io/website-agency/demos/el-cartel-colombian-restaurant/index.html",
+    "caption": "🍽️ Just built a modern website redesign for El Cartel Colombian Restaurant in Miami FL! Mobile-first, fast, and designed to convert. Check it out: https://warriorlegacy.github.io/website-agency/demos/el-cartel-colombian-restaurant/index.html #WebDesign #RestaurantMarketing",
+    "platforms": [
+      "linkedin",
+      "x",
+      "instagram"
+    ],
+    "scheduledAt": "2026-12-20T10:39:28.634Z",
+    "status": "queued",
+    "createdAt": "2026-12-20T09:39:28.634Z"
+  },
+  {
+    "id": "post_wok-town_1797759574903",
+    "slug": "wok-town",
+    "businessName": "Wok Town",
+    "niche": "restaurant",
+    "city": "Miami FL",
+    "demoUrl": "https://warriorlegacy.github.io/website-agency/demos/wok-town/index.html",
+    "caption": "🍽️ Just built a modern website redesign for Wok Town in Miami FL! Mobile-first, fast, and designed to convert. Check it out: https://warriorlegacy.github.io/website-agency/demos/wok-town/index.html #WebDesign #RestaurantMarketing",
+    "platforms": [
+      "linkedin",
+      "x",
+      "instagram"
+    ],
+    "scheduledAt": "2026-12-20T10:39:34.903Z",
+    "status": "queued",
+    "createdAt": "2026-12-20T09:39:34.903Z"
   }
 ]
