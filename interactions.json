@@ -42762,5 +42762,145 @@
     "direction": "outbound",
     "provider": "smtp",
     "timestamp": "2026-12-20T09:39:37.779Z"
+  },
+  {
+    "lead_slug": "la-palapa",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-20T13:54:39.251Z"
+  },
+  {
+    "lead_slug": "chinatown",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-20T13:54:39.547Z"
+  },
+  {
+    "lead_slug": "thundercloud-subs",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-20T13:54:39.770Z"
+  },
+  {
+    "lead_slug": "clark-street-dog",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-20T13:54:40.124Z"
+  },
+  {
+    "lead_slug": "austin-dental-works",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-20T13:54:40.980Z"
+  },
+  {
+    "lead_slug": "hammons-family-dental",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-20T13:54:41.342Z"
+  },
+  {
+    "lead_slug": "fastbraces",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-20T13:54:41.802Z"
+  },
+  {
+    "lead_slug": "lincoln-square-orthodontics",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-20T13:54:42.095Z"
+  },
+  {
+    "lead_slug": "becker-roofing-company",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-20T13:54:42.427Z"
+  },
+  {
+    "lead_slug": "krosno-inc",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-20T13:54:43.275Z"
+  },
+  {
+    "lead_slug": "smiles-by-dentistry",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-20T13:54:43.860Z"
+  },
+  {
+    "lead_slug": "lone-star-pediatric-dental",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-20T13:54:44.557Z"
+  },
+  {
+    "lead_slug": "epic-smiles-miami",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-20T13:54:45.190Z"
+  },
+  {
+    "lead_slug": "minnihan-painting",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-20T13:54:45.966Z"
+  },
+  {
+    "lead_slug": "chicago-cooling-heating-refrigeration",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-20T13:54:46.587Z"
+  },
+  {
+    "lead_slug": "cook-county-lumber-co",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-20T13:54:47.110Z"
+  },
+  {
+    "lead_slug": "el-cartel-colombian-restaurant",
+    "action": "voice_call",
+    "channel": "voice_ai",
+    "direction": "outbound",
+    "provider": "ai_simulation",
+    "outcome": "demo_reviewed",
+    "duration_sec": 95,
+    "summary": "Alex successfully pitched a pre-built website demo for El Cartel Colombian Restaurant, overcoming initial time resistance and securing the owner's commitment to review the live link.",
+    "transcript": "ALEX: Hi Jordan, this is Alex with Apex AI Web Studio. I know you're busy running El Cartel, but I was in the neighborhood digitally and noticed you don't have a website yet for your 4.7-star restaurant, so I actually went ahead and built a complete modern website demo for you. Do you have two minutes to hear how it looks?\nOWNER: I'm pretty busy right now with the lunch rush prep. How did you even find us, and how much is this going to cost me?\nALEX: Completely understand the lunch rush! I found you on Google maps and was blown away by your reviews. As for cost, it's a simple flat package of $750 for everything, including online ordering and mobile optimization. I've already hosted the live demo for you at http://localhost:3030/demos/el-cartel-colombian-restaurant/index.html so you can see it right on your phone.\nOWNER: Oh wow, you actually built a full demo already? Send me that link via text or email, and I'll take a look at it after service today.",
+    "timestamp": "2026-12-20T13:54:48.697Z"
   }
 ]
