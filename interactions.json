@@ -43347,5 +43347,109 @@
     "direction": "outbound",
     "provider": "smtp",
     "timestamp": "2026-12-21T10:59:01.158Z"
+  },
+  {
+    "lead_slug": "la-palapa",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-21T11:19:33.697Z"
+  },
+  {
+    "lead_slug": "chinatown",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-21T11:19:34.016Z"
+  },
+  {
+    "lead_slug": "clark-street-dog",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-21T11:19:34.510Z"
+  },
+  {
+    "lead_slug": "lou-malnatis-pizzeria",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-21T11:19:34.944Z"
+  },
+  {
+    "lead_slug": "austin-dental-works",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-21T11:19:35.227Z"
+  },
+  {
+    "lead_slug": "hammons-family-dental",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-21T11:19:35.544Z"
+  },
+  {
+    "lead_slug": "fastbraces",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-21T11:19:35.885Z"
+  },
+  {
+    "lead_slug": "lincoln-square-orthodontics",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-21T11:19:36.134Z"
+  },
+  {
+    "lead_slug": "becker-roofing-company",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-21T11:19:36.491Z"
+  },
+  {
+    "lead_slug": "krosno-inc",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-21T11:19:44.767Z"
+  },
+  {
+    "lead_slug": "electrician-network-miami-beach",
+    "action": "voice_call",
+    "channel": "voice_ai",
+    "direction": "outbound",
+    "provider": "ai_simulation",
+    "outcome": "meeting_scheduled",
+    "duration_sec": 115,
+    "summary": "Jordan agreed to a 10-minute review call for Thursday after hearing about the $750 flat package and pre-built demo.",
+    "transcript": "OWNER: Yeah, hi. I'm in the middle of a job, so I'm busy. What is this about?\nALEX: Hi Jordan, this is Alex from Apex AI Web Studio. I know you're swamped, so I’ll be quick. I noticed Electrician Network Miami Beach has a great 4.7-star reputation but currently doesn't have a website to capture those leads. I’ve actually built a live demo for you to see what we could do. How does that sound?\nOWNER: A demo? How did you find us, and what’s the catch? I don’t have time for a long sales pitch.\nALEX: No catch, just a flat $750 package for a modern, mobile-friendly site. I found you through local trade directories. Since I already built the demo, you can check it out right now at this link, or we can hop on a 10-minute call later this week to review it together. Which works better for your schedule?\nOWNER: Ten minutes is doable. Send me the link and let’s set up a time for Thursday afternoon. Thanks.",
+    "timestamp": "2026-12-21T11:19:46.040Z"
+  },
+  {
+    "lead_slug": "david-carpentry-inc",
+    "action": "voice_call",
+    "channel": "voice_ai",
+    "direction": "outbound",
+    "provider": "ai_simulation",
+    "outcome": "demo_reviewed",
+    "duration_sec": 130,
+    "summary": "Alex pitched a pre-built website demo for David Carpentry Inc. for a flat $750, and Jordan agreed to check out the live link.",
+    "transcript": "JORDAN: Hello, this is David Carpentry, I'm pretty busy right now, what is this about?\nALEX: Hi Jordan, I'm Alex with Apex AI Web Studio. I noticed your 4.7-star rating in Miami, but your current website is a bit dated and isn't showing off your craftsmanship as well as it could. I actually went ahead and built a brand-new, modern demo specifically for David Carpentry Inc.\nJORDAN: Oh really? You built a whole site already? How much is this going to cost me, and how did you even find me?\nALEX: We found you through your stellar local reviews and wanted to prove our value upfront. The complete modern website package is a flat $750 with no hidden fees. You can check out the live demo right now at http://localhost:3030/demos/david-carpentry-inc/index.html. Let me know what you think!",
+    "timestamp": "2026-12-21T11:19:50.849Z"
   }
 ]
