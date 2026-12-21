@@ -43142,5 +43142,210 @@
     "direction": "internal",
     "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
     "timestamp": "2026-12-21T02:58:54.959Z"
+  },
+  {
+    "lead_slug": "la-palapa",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-21T10:58:10.276Z"
+  },
+  {
+    "lead_slug": "chinatown",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-21T10:58:10.574Z"
+  },
+  {
+    "lead_slug": "clark-street-dog",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-21T10:58:11.406Z"
+  },
+  {
+    "lead_slug": "lou-malnatis-pizzeria",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-21T10:58:11.695Z"
+  },
+  {
+    "lead_slug": "austin-dental-works",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-21T10:58:11.978Z"
+  },
+  {
+    "lead_slug": "hammons-family-dental",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-21T10:58:12.227Z"
+  },
+  {
+    "lead_slug": "fastbraces",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-21T10:58:12.514Z"
+  },
+  {
+    "lead_slug": "lincoln-square-orthodontics",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-21T10:58:12.816Z"
+  },
+  {
+    "lead_slug": "becker-roofing-company",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-21T10:58:14.323Z"
+  },
+  {
+    "lead_slug": "krosno-inc",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-21T10:58:15.050Z"
+  },
+  {
+    "lead_slug": "freshworks-dental-studio",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-21T10:58:15.857Z"
+  },
+  {
+    "lead_slug": "plumbers-of-miami",
+    "action": "audit",
+    "channel": "system",
+    "result": "Score: 4/10",
+    "timestamp": "2026-12-21T10:58:34.671Z"
+  },
+  {
+    "lead_slug": "plumbers-of-miami",
+    "action": "generate_mvp",
+    "channel": "system",
+    "result": "/demos/plumbers-of-miami/index.html",
+    "timestamp": "2026-12-21T10:58:34.700Z"
+  },
+  {
+    "lead_slug": "plumbers-of-miami",
+    "action": "draft_outreach",
+    "channel": "system",
+    "timestamp": "2026-12-21T10:58:38.326Z"
+  },
+  {
+    "lead_slug": "plumbers-of-miami",
+    "channel": "email",
+    "direction": "outbound",
+    "action": "send_email",
+    "provider": "smtp",
+    "messageId": "smtp-1797850719170",
+    "to": "error-lite+49f7@duckduckgo.com",
+    "subject": "Quick redesign idea for Plumbers of miami",
+    "timestamp": "2026-12-21T10:58:39.178Z"
+  },
+  {
+    "lead_slug": "plumbers-of-miami",
+    "action": "send_email",
+    "channel": "email",
+    "direction": "outbound",
+    "provider": "smtp",
+    "timestamp": "2026-12-21T10:58:39.193Z"
+  },
+  {
+    "lead_slug": "electrician-network-miami-beach",
+    "action": "audit",
+    "channel": "system",
+    "result": "Score: 2/10",
+    "timestamp": "2026-12-21T10:58:41.098Z"
+  },
+  {
+    "lead_slug": "electrician-network-miami-beach",
+    "action": "generate_mvp",
+    "channel": "system",
+    "result": "/demos/electrician-network-miami-beach/index.html",
+    "timestamp": "2026-12-21T10:58:41.125Z"
+  },
+  {
+    "lead_slug": "electrician-network-miami-beach",
+    "action": "draft_outreach",
+    "channel": "system",
+    "timestamp": "2026-12-21T10:58:44.934Z"
+  },
+  {
+    "lead_slug": "electrician-network-miami-beach",
+    "channel": "email",
+    "direction": "outbound",
+    "action": "send_email",
+    "provider": "smtp",
+    "messageId": "smtp-1797850726153",
+    "to": "error-lite+49f7@duckduckgo.com",
+    "subject": "Quick redesign idea for Electrician Network Miami Beach",
+    "timestamp": "2026-12-21T10:58:46.161Z"
+  },
+  {
+    "lead_slug": "electrician-network-miami-beach",
+    "action": "send_email",
+    "channel": "email",
+    "direction": "outbound",
+    "provider": "smtp",
+    "timestamp": "2026-12-21T10:58:46.174Z"
+  },
+  {
+    "lead_slug": "david-carpentry-inc",
+    "action": "audit",
+    "channel": "system",
+    "result": "Score: 4/10",
+    "timestamp": "2026-12-21T10:58:57.860Z"
+  },
+  {
+    "lead_slug": "david-carpentry-inc",
+    "action": "generate_mvp",
+    "channel": "system",
+    "result": "/demos/david-carpentry-inc/index.html",
+    "timestamp": "2026-12-21T10:58:57.895Z"
+  },
+  {
+    "lead_slug": "david-carpentry-inc",
+    "action": "draft_outreach",
+    "channel": "system",
+    "timestamp": "2026-12-21T10:59:00.475Z"
+  },
+  {
+    "lead_slug": "david-carpentry-inc",
+    "channel": "email",
+    "direction": "outbound",
+    "action": "send_email",
+    "provider": "smtp",
+    "messageId": "smtp-1797850741136",
+    "to": "error-lite+49f7@duckduckgo.com",
+    "subject": "Quick redesign idea for David Carpentry Inc.",
+    "timestamp": "2026-12-21T10:59:01.144Z"
+  },
+  {
+    "lead_slug": "david-carpentry-inc",
+    "action": "send_email",
+    "channel": "email",
+    "direction": "outbound",
+    "provider": "smtp",
+    "timestamp": "2026-12-21T10:59:01.158Z"
   }
 ]

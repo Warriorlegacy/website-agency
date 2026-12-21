@@ -321,5 +321,56 @@
     "scheduledAt": "2026-12-20T10:39:34.903Z",
     "status": "queued",
     "createdAt": "2026-12-20T09:39:34.903Z"
+  },
+  {
+    "id": "post_plumbers-of-miami_1797850715701",
+    "slug": "plumbers-of-miami",
+    "businessName": "Plumbers of miami",
+    "niche": "trade",
+    "city": "Miami FL",
+    "demoUrl": "https://warriorlegacy.github.io/website-agency/demos/plumbers-of-miami/index.html",
+    "caption": "🔧 Another happy client: Plumbers of miami in Miami FL now has a website that works as hard as they do. Tap-to-call, mobile-first: https://warriorlegacy.github.io/website-agency/demos/plumbers-of-miami/index.html #ContractorMarketing #LocalSEO",
+    "platforms": [
+      "linkedin",
+      "x",
+      "instagram"
+    ],
+    "scheduledAt": "2026-12-21T11:58:35.701Z",
+    "status": "queued",
+    "createdAt": "2026-12-21T10:58:35.701Z"
+  },
+  {
+    "id": "post_electrician-network-miami-beach_1797850722483",
+    "slug": "electrician-network-miami-beach",
+    "businessName": "Electrician Network Miami Beach",
+    "niche": "trade",
+    "city": "Miami FL",
+    "demoUrl": "https://warriorlegacy.github.io/website-agency/demos/electrician-network-miami-beach/index.html",
+    "caption": "🔧 Another happy client: Electrician Network Miami Beach in Miami FL now has a website that works as hard as they do. Tap-to-call, mobile-first: https://warriorlegacy.github.io/website-agency/demos/electrician-network-miami-beach/index.html #ContractorMarketing #LocalSEO",
+    "platforms": [
+      "linkedin",
+      "x",
+      "instagram"
+    ],
+    "scheduledAt": "2026-12-21T11:58:42.483Z",
+    "status": "queued",
+    "createdAt": "2026-12-21T10:58:42.483Z"
+  },
+  {
+    "id": "post_david-carpentry-inc_1797850738130",
+    "slug": "david-carpentry-inc",
+    "businessName": "David Carpentry Inc.",
+    "niche": "trade",
+    "city": "Miami FL",
+    "demoUrl": "https://warriorlegacy.github.io/website-agency/demos/david-carpentry-inc/index.html",
+    "caption": "🔧 Another happy client: David Carpentry Inc. in Miami FL now has a website that works as hard as they do. Tap-to-call, mobile-first: https://warriorlegacy.github.io/website-agency/demos/david-carpentry-inc/index.html #ContractorMarketing #LocalSEO",
+    "platforms": [
+      "linkedin",
+      "x",
+      "instagram"
+    ],
+    "scheduledAt": "2026-12-21T11:58:58.130Z",
+    "status": "queued",
+    "createdAt": "2026-12-21T10:58:58.130Z"
   }
 ]

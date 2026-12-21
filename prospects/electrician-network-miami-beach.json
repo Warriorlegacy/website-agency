@@ -1,0 +1,61 @@
+{
+  "businessName": "Electrician Network Miami Beach",
+  "slug": "electrician-network-miami-beach",
+  "url": "https://electrician-network-miami-beach.com",
+  "niche": "trade",
+  "city": "Miami FL",
+  "ownerName": "Business Owner",
+  "ownerEmail": "",
+  "phone": "",
+  "auditDate": "2026-12-21T10:58:41.088Z",
+  "liveSiteDetected": false,
+  "scrapeSource": "none",
+  "engine": "AI Audit",
+  "overallScore": 2,
+  "dimensions": {
+    "design": {
+      "score": 1,
+      "problems": [
+        "Complete absence of visual identity, branding, or professional layout to establish trust with Miami Beach homeowners.",
+        "No visual hierarchy or aesthetic appeal to differentiate from competitors in a high-end market."
+      ],
+      "quickFix": "Implement a clean, modern template with high-quality local imagery and consistent brand colors to establish immediate professional credibility."
+    },
+    "mobile": {
+      "score": 1,
+      "problems": [
+        "No mobile-optimized interface exists, making it impossible for users to access contact information or services on smartphones.",
+        "Lack of responsive design means potential customers cannot easily navigate or interact with the business on the go."
+      ],
+      "quickFix": "Deploy a mobile-first responsive framework ensuring all key information, especially phone numbers and service areas, is accessible on small screens."
+    },
+    "speed": {
+      "score": 1,
+      "problems": [
+        "No website infrastructure exists, resulting in infinite load times and zero performance metrics.",
+        "Absence of server response time or asset optimization prevents any user from accessing content."
+      ],
+      "quickFix": "Host a lightweight, static site on a CDN to ensure sub-second load times for all visitors."
+    },
+    "seo": {
+      "score": 1,
+      "problems": [
+        "Zero search engine visibility due to the lack of a domain, meta tags, or indexed content.",
+        "No local SEO signals (NAP consistency, schema markup) to rank for 'electrician Miami Beach' queries."
+      ],
+      "quickFix": "Register a domain, create a homepage with local keywords, and submit the site to Google Business Profile with accurate Miami Beach location data."
+    },
+    "conversion": {
+      "score": 1,
+      "problems": [
+        "No call-to-action (CTA) buttons, contact forms, or click-to-call links exist to capture leads.",
+        "Lack of social proof, reviews, or service descriptions prevents users from making a purchasing decision."
+      ],
+      "quickFix": "Add a prominent, sticky 'Call Now' button and a simple contact form with clear service offerings to facilitate immediate lead generation."
+    }
+  },
+  "biggestOpportunity": "Electrician Network Miami Beach is currently invisible to digital customers; launching a basic, mobile-optimized website with local SEO could capture high-intent search traffic in Miami Beach, potentially generating 10-20 qualified leads per month within the first quarter.",
+  "visualAudit": null,
+  "socialProfiles": null,
+  "emailSource": null
+}

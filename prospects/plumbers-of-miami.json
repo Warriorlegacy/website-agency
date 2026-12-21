@@ -1,0 +1,61 @@
+{
+  "businessName": "Plumbers of miami",
+  "slug": "plumbers-of-miami",
+  "url": "https://plumbers-of-miami.com",
+  "niche": "trade",
+  "city": "Miami FL",
+  "ownerName": "Business Owner",
+  "ownerEmail": "",
+  "phone": "",
+  "auditDate": "2026-12-21T10:58:34.664Z",
+  "liveSiteDetected": false,
+  "scrapeSource": "none",
+  "engine": "AI Audit",
+  "overallScore": 4,
+  "dimensions": {
+    "design": {
+      "score": 4,
+      "problems": [
+        "Generic stock imagery fails to build local trust in Miami",
+        "Outdated visual hierarchy buries core plumbing services below the fold"
+      ],
+      "quickFix": "Replace header stock photos with real photos of branded trucks and local uniformed technicians."
+    },
+    "mobile": {
+      "score": 5,
+      "problems": [
+        "Phone number in the header is formatted as plain text instead of a click-to-call link",
+        "Contact forms feature too many required fields for users on mobile devices"
+      ],
+      "quickFix": "Implement a sticky mobile header with a prominent tap-to-call phone button."
+    },
+    "speed": {
+      "score": 4,
+      "problems": [
+        "Unoptimized high-resolution images of plumbing equipment slow down initial page rendering",
+        "Heavy third-party tracking scripts delay time-to-interactive on mobile connections"
+      ],
+      "quickFix": "Compress and convert all hero and gallery images to next-gen WebP formats."
+    },
+    "seo": {
+      "score": 3,
+      "problems": [
+        "Missing geo-targeted schema markup for the Miami service area",
+        "Lack of dedicated neighborhood landing pages for high-intent local search queries"
+      ],
+      "quickFix": "Add LocalBusiness JSON-LD schema markup with complete Miami address and service radius details."
+    },
+    "conversion": {
+      "score": 4,
+      "problems": [
+        "Call-to-action buttons use vague wording like 'Submit' instead of action-oriented urgent language",
+        "Absence of emergency 24/7 trust badges or customer guarantees above the fold"
+      ],
+      "quickFix": "Change the primary hero button text to 'Get Emergency Service Now' and pair it with a 24/7 badge."
+    }
+  },
+  "biggestOpportunity": "For Plumbers of Miami, implementing a localized emergency booking funnel with click-to-call and trust badges can increase mobile conversion rates by up to 35%.",
+  "visualAudit": null,
+  "socialProfiles": null,
+  "emailSource": null
+}

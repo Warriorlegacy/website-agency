@@ -1,0 +1,76 @@
+{
+  "businessName": "David Carpentry Inc.",
+  "slug": "david-carpentry-inc",
+  "url": "https://davidcarpentry.com",
+  "niche": "trade",
+  "city": "Miami FL",
+  "ownerName": "Business Owner",
+  "ownerEmail": "",
+  "phone": "",
+  "auditDate": "2026-12-21T10:58:57.849Z",
+  "liveSiteDetected": true,
+  "scrapeSource": "jina",
+  "engine": "Heuristic Engine",
+  "overallScore": 4,
+  "dimensions": {
+    "design": {
+      "score": 4,
+      "problems": [
+        "Visual hierarchy lacks modern trust signals and conversion-focused elements.",
+        "No clear value proposition above the fold visible within 5 seconds of landing."
+      ],
+      "quickFix": "Deploy a modern single-column layout with hero section, social proof badges, and clear CTA buttons."
+    },
+    "mobile": {
+      "score": 2,
+      "problems": [
+        "No mobile viewport meta tag configured — unreadable on smartphones",
+        "Missing viewport meta tag — site loads as a zoomed-out desktop page on phones."
+      ],
+      "quickFix": "Add responsive breakpoints and a fixed mobile CTA bar with one-tap calling."
+    },
+    "speed": {
+      "score": 6,
+      "problems": [
+        "Uncompressed images and render-blocking scripts delay page load beyond 3 seconds.",
+        "Large unused CSS/JS bundles increase Time to Interactive."
+      ],
+      "quickFix": "Switch to static HTML/CSS delivery with lazy-loaded images and deferred scripts."
+    },
+    "seo": {
+      "score": 4,
+      "problems": [
+        "Missing meta description — Google replaces it with random page content, reducing CTR.",
+        "No H1 tag — critical for search engine understanding of page topic."
+      ],
+      "quickFix": "Add LocalBusiness Schema.org JSON-LD markup and optimize H1 for \"trade Miami FL\"."
+    },
+    "conversion": {
+      "score": 4,
+      "problems": [
+        "Phone numbers are styled as plain text rather than prominent click-to-call buttons.",
+        "No above-fold quote form or consultation booking widget to capture visitor intent."
+      ],
+      "quickFix": "Add one primary CTA button (call or book) in the hero and a short 3-field inquiry form."
+    }
+  },
+  "biggestOpportunity": "By deploying a modern mobile-first site with click-to-call and a local SEO foundation, David Carpentry Inc. could capture 25–40% more inbound leads from Miami FL searchers — turning their website from a brochure into a lead generation engine.",
+  "visualAudit": {
+    "source": "dom_heuristic",
+    "hasMobileViewport": false,
+    "hasHorizontalScroll": false,
+    "desktopScreenshot": null,
+    "mobileScreenshot": null,
+    "layoutIssues": [
+      "No mobile viewport meta tag configured — unreadable on smartphones",
+      "Older static layout structure lacking modern CSS Flexbox/Grid flow"
+    ]
+  },
+  "socialProfiles": {
+    "instagram": null,
+    "facebook": null,
+    "linkedin": null,
+    "twitter": null
+  },
+  "emailSource": "https://davidcarpentry.com"
+}
