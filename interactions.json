@@ -44803,5 +44803,120 @@
     "channel": "system",
     "reason": "3 outbound touches have been made with no recorded reply, triggering the rule to move to nurture after 3+ touches with no response.",
     "timestamp": "2026-12-23T14:35:37.103Z"
+  },
+  {
+    "lead_slug": "la-palapa",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-23T15:33:36.050Z"
+  },
+  {
+    "lead_slug": "chinatown",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-23T15:33:36.445Z"
+  },
+  {
+    "lead_slug": "clark-street-dog",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-23T15:33:36.881Z"
+  },
+  {
+    "lead_slug": "lou-malnatis-pizzeria",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-23T15:33:37.103Z"
+  },
+  {
+    "lead_slug": "austin-dental-works",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-23T15:33:37.334Z"
+  },
+  {
+    "lead_slug": "hammons-family-dental",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-23T15:33:37.681Z"
+  },
+  {
+    "lead_slug": "fastbraces",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-23T15:33:38.052Z"
+  },
+  {
+    "lead_slug": "lincoln-square-orthodontics",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-23T15:33:38.385Z"
+  },
+  {
+    "lead_slug": "becker-roofing-company",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-23T15:33:38.611Z"
+  },
+  {
+    "lead_slug": "krosno-inc",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-23T15:33:39.371Z"
+  },
+  {
+    "lead_slug": "kc-dental",
+    "action": "voice_call",
+    "channel": "voice_ai",
+    "direction": "outbound",
+    "provider": "ai_simulation",
+    "outcome": "demo_reviewed",
+    "duration_sec": 115,
+    "summary": "Alex pitched a pre-built website demo for KC Dental for $750, prompting Jordan to agree to check out the live link.",
+    "transcript": "OWNER: Hello, this is Jordan. I'm right in the middle of patient charts, so what is this call about?\nALEX: Hi Jordan, I know you're busy running KC Dental. I'm Alex with Apex AI Web Studio. I was checking out your 4.7-star rating online, but noticed your website could use a modern refresh, so we actually went ahead and built a brand-new live demo specifically for your practice.\nOWNER: You already built a demo for us? How much is something like that going to cost, and how long does it take?\nALEX: It's a flat $750 package with zero hidden fees, and you can view it right now at http://localhost:3030/demos/kc-dental/index.html. Take two minutes to look it over, and if you like it, we can make it live today.",
+    "timestamp": "2026-12-23T15:33:41.580Z"
+  },
+  {
+    "lead_slug": "flossy-smiles-dental-implants-esthetics-dr-gio",
+    "action": "voice_call",
+    "channel": "voice_ai",
+    "direction": "outbound",
+    "provider": "ai_simulation",
+    "outcome": "demo_reviewed",
+    "duration_sec": 135,
+    "summary": "Alex successfully pitched a pre-built modern website demo for Flossy Smiles, addressing cost and time concerns, resulting in the owner agreeing to check out the live demo link.",
+    "transcript": "OWNER: Flossy Smiles, Dr. Gio's office, this is Jordan speaking. I'm pretty busy right now, so what is this call about?\nALEX: Hi Jordan, I totally respect your time. I'm Alex with Apex AI Web Studio. I noticed Flossy Smiles has fantastic 4.7-star reviews, but your current website is a bit outdated and doesn't showcase your implant work well on mobile. We actually went ahead and built a modern, high-converting preview specifically for Dr. Gio's practice to fix that.\nOWNER: Oh, really? Wow, you actually built something for us already? That sounds expensive, and honestly, we don't have hours to sit through a lengthy sales pitch right now.\nALEX: No lengthy pitch at all, Jordan. It's a flat $750 package for the fully built site, and you can view the live demo right now at localhost:3030/demos/flossy-smiles-dental-implants-esthetics-dr-gio/index.html. Take two minutes to look it over whenever you have a coffee break, and let me know what you think!",
+    "timestamp": "2026-12-23T15:33:44.156Z"
+  },
+  {
+    "lead_slug": "j-kim-dental-ltd",
+    "action": "voice_call",
+    "channel": "voice_ai",
+    "direction": "outbound",
+    "provider": "deterministic_simulation",
+    "outcome": "demo_reviewed",
+    "duration_sec": 95,
+    "summary": "Owner agreed to review live demo website",
+    "timestamp": "2026-12-23T15:33:45.172Z"
   }
 ]
