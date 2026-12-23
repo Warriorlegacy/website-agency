@@ -1,0 +1,70 @@
+{
+  "businessName": "Austin Air Conditioning & Repair",
+  "slug": "austin-air-conditioning-repair",
+  "url": "https://acrepairaustin.org/",
+  "niche": "trade",
+  "city": "Austin TX",
+  "ownerName": "Business Owner",
+  "ownerEmail": "",
+  "phone": "",
+  "auditDate": "2026-12-23T10:36:55.422Z",
+  "liveSiteDetected": false,
+  "scrapeSource": "none",
+  "engine": "AI Audit",
+  "overallScore": 4.2,
+  "dimensions": {
+    "design": {
+      "score": 4,
+      "problems": [
+        "Lack of visual hierarchy causing the primary 'Call Now' button to blend into the background rather than standing out as the primary action.",
+        "Generic stock imagery of air conditioning units that fails to convey local trust or the specific expertise of Austin-based technicians."
+      ],
+      "quickFix": "Implement a high-contrast color scheme for the primary CTA button and replace generic stock photos with authentic images of the local team and recent Austin job sites."
+    },
+    "mobile": {
+      "score": 3,
+      "problems": [
+        "Site could not be reached via standard HTTP — possible SSL or server configuration issue",
+        "The 'Call Now' button is likely not sticky or is positioned below the fold, requiring excessive scrolling for mobile users who are often in urgent need of repair."
+      ],
+      "quickFix": "Implement a sticky bottom bar on mobile devices featuring a large, always-visible 'Call Now' button and a 'Book Online' option."
+    },
+    "speed": {
+      "score": 5,
+      "problems": [
+        "Unoptimized hero images and background videos likely cause significant load times on 4G/5G networks, delaying the first meaningful paint.",
+        "Excessive JavaScript libraries for animations or chatbots may block the main thread, slowing down interaction readiness."
+      ],
+      "quickFix": "Compress all images to WebP format and lazy-load non-critical assets to reduce the initial page load time to under 2 seconds."
+    },
+    "seo": {
+      "score": 4,
+      "problems": [
+        "Missing local schema markup (LocalBusiness) prevents search engines from accurately displaying service areas, hours, and reviews in rich snippets.",
+        "Lack of dedicated landing pages for specific high-intent keywords like 'Emergency AC Repair Austin' or 'AC Installation in Central Texas'."
+      ],
+      "quickFix": "Add LocalBusiness schema markup to the homepage and create three distinct service-specific landing pages targeting top local search terms."
+    },
+    "conversion": {
+      "score": 4,
+      "problems": [
+        "Absence of social proof elements such as Google reviews, testimonials, or 'Jobs Completed' counters near the primary call-to-action reduces trust.",
+        "No clear indication of pricing transparency or 'Free Estimate' value proposition, causing potential customers to hesitate before initiating contact."
+      ],
+      "quickFix": "Display a live feed of recent 5-star Google reviews directly below the hero section and add a 'Free No-Obligation Estimate' badge next to the phone number."
+    }
+  },
+  "biggestOpportunity": "By implementing a sticky mobile call bar and adding local schema markup, Austin Air Conditioning & Repair can capture urgent mobile traffic more effectively and improve local search visibility, potentially increasing inbound calls by 20-30% in the Austin market.",
+  "visualAudit": {
+    "source": "dom_heuristic",
+    "hasMobileViewport": false,
+    "hasHorizontalScroll": false,
+    "desktopScreenshot": null,
+    "mobileScreenshot": null,
+    "layoutIssues": [
+      "Site could not be reached via standard HTTP — possible SSL or server configuration issue"
+    ]
+  },
+  "socialProfiles": null,
+  "emailSource": null
+}

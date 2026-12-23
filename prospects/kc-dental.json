@@ -1,0 +1,70 @@
+{
+  "businessName": "KC Dental",
+  "slug": "kc-dental",
+  "url": "https://www.kcdentalaustin.com/",
+  "niche": "medical",
+  "city": "Austin TX",
+  "ownerName": "Business Owner",
+  "ownerEmail": "",
+  "phone": "",
+  "auditDate": "2026-12-23T10:35:53.986Z",
+  "liveSiteDetected": true,
+  "scrapeSource": "jina",
+  "engine": "AI Audit",
+  "overallScore": 6.2,
+  "dimensions": {
+    "design": {
+      "score": 6,
+      "problems": [
+        "The hero section relies on a generic stock-style team photo rather than high-quality, authentic imagery of the specific Austin office environment or Dr. Chen, reducing local trust signals.",
+        "The visual hierarchy is weak; the primary value proposition 'Comprehensive Dental Care in Northwest Austin' is buried under a generic subheader, making it hard for users to instantly grasp the unique selling point."
+      ],
+      "quickFix": "Replace the generic team photo with a high-resolution, warm image of the actual Parmer and McNeil Plaza office interior or Dr. Chen in her element to boost local authenticity and trust."
+    },
+    "mobile": {
+      "score": 5,
+      "problems": [
+        "Site could not be reached via standard HTTP — possible SSL or server configuration issue",
+        "The navigation menu is deeply nested (Services > 6 sub-items), which likely creates a cumbersome 'hamburger' menu experience on mobile, forcing users to tap multiple times to find specific services like Invisalign."
+      ],
+      "quickFix": "Implement a sticky bottom bar on mobile devices featuring two large buttons: 'Call (512) XXX-XXXX' and 'Book Online' to reduce friction for mobile users."
+    },
+    "speed": {
+      "score": 7,
+      "problems": [
+        "The site uses a WordPress theme (Genesis framework) which can be heavy if not optimized; the presence of multiple large image assets (like the wide team photo) without explicit lazy-loading indicators in the markup suggests potential render-blocking issues.",
+        "The URL structure includes unnecessary parameters or deep nesting (e.g., /about-us/#meetthedoors) which can slow down initial page load times if not properly cached."
+      ],
+      "quickFix": "Implement a caching plugin (like WP Rocket or W3 Total Cache) and enable lazy loading for all images, specifically optimizing the large hero image to WebP format."
+    },
+    "seo": {
+      "score": 7,
+      "problems": [
+        "The title tag 'Best Dentist in Austin | KC Dental' is overly generic and highly competitive; it lacks specific geographic modifiers like 'Northwest Austin' or 'Parmer & McNeil' which are mentioned in the body but not the title.",
+        "The H1 tag 'Your Austin Family, Cosmetic Dentistry Office' is descriptive but misses high-intent keywords like 'Dentist' or 'Dental Care' in the primary heading, potentially weakening on-page SEO relevance."
+      ],
+      "quickFix": "Update the H1 to 'Northwest Austin Family & Cosmetic Dentist | KC Dental' and adjust the title tag to include 'Parmer & McNeil' to capture local long-tail search traffic."
+    },
+    "conversion": {
+      "score": 6,
+      "problems": [
+        "The primary Call-to-Action (CTA) is a generic 'Contact Us' link, which is a high-friction action; it does not explicitly offer 'Book an Appointment' or 'Request a Callback', which are lower-friction, higher-conversion actions for dental patients.",
+        "There is a lack of social proof (reviews, testimonials, or 'As Seen In' badges) in the above-the-fold content, which is a critical trust barrier for new patients choosing a medical provider."
+      ],
+      "quickFix": "Change the primary CTA button text from 'Contact Us' to 'Book Your First Visit' and add a 5-star Google Review badge with a count directly below the hero section to build immediate trust."
+    }
+  },
+  "biggestOpportunity": "KC Dental can significantly increase new patient bookings in Northwest Austin by replacing the generic 'Contact Us' CTA with a direct 'Book Online' link and adding prominent Google Review badges, which could potentially lift conversion rates by 15-20% by reducing friction and building immediate trust.",
+  "visualAudit": {
+    "source": "dom_heuristic",
+    "hasMobileViewport": false,
+    "hasHorizontalScroll": false,
+    "desktopScreenshot": null,
+    "mobileScreenshot": null,
+    "layoutIssues": [
+      "Site could not be reached via standard HTTP — possible SSL or server configuration issue"
+    ]
+  },
+  "socialProfiles": null,
+  "emailSource": null
+}

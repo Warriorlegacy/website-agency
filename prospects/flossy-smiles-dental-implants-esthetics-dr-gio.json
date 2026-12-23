@@ -1,0 +1,70 @@
+{
+  "businessName": "Flossy Smiles Dental Implants & Esthetics: Dr. Gio",
+  "slug": "flossy-smiles-dental-implants-esthetics-dr-gio",
+  "url": "https://www.flossysmiles.com/",
+  "niche": "medical",
+  "city": "Miami FL",
+  "ownerName": "Business Owner",
+  "ownerEmail": "",
+  "phone": "",
+  "auditDate": "2026-12-23T10:36:03.693Z",
+  "liveSiteDetected": true,
+  "scrapeSource": "jina",
+  "engine": "AI Audit",
+  "overallScore": 7,
+  "dimensions": {
+    "design": {
+      "score": 7,
+      "problems": [
+        "Header clutter with multiple nested dropdown menus and redundant navigation items.",
+        "Brand visual hierarchy lacks an immediately striking hero section focusing on Dr. Gio's credibility."
+      ],
+      "quickFix": "Streamline the top navigation bar by consolidating secondary links into a cleaner menu and feature a high-impact, trust-building video or photo of Dr. Gio in the primary hero fold."
+    },
+    "mobile": {
+      "score": 8,
+      "problems": [
+        "Site could not be reached via standard HTTP — possible SSL or server configuration issue",
+        "Multiple phone numbers for different locations create potential confusion for mobile users tapping to call."
+      ],
+      "quickFix": "Implement a location-aware floating sticky bottom bar on mobile that dynamically displays the correct local phone number and a prominent 'Book Now' button based on user location."
+    },
+    "speed": {
+      "score": 7,
+      "problems": [
+        "Header image assets and potential unoptimized transparent PNGs can delay initial First Contentful Paint.",
+        "Third-party booking widgets like Zocdoc may introduce script execution delays."
+      ],
+      "quickFix": "Audit and compress all image assets in the header and hero sections to next-gen WebP formats and defer non-critical third-party JavaScript."
+    },
+    "seo": {
+      "score": 8,
+      "problems": [
+        "Title tag mixes Hollywood and Miami geographical references which may dilute local SEO relevance.",
+        "Internal linking structure spreads link equity across too many deeply nested subfolders without strong keyword anchoring."
+      ],
+      "quickFix": "Optimize localized landing pages specifically tailored to Miami and Hollywood separately, ensuring meta titles, H1s, and local schema markup match each exact geographic market."
+    },
+    "conversion": {
+      "score": 6,
+      "problems": [
+        "Reliance on external Zocdoc widget redirects users away from the primary conversion ecosystem.",
+        "Call-to-action buttons compete with secondary links like 'Skip to Main Content' and multiple location dropdowns right at the top."
+      ],
+      "quickFix": "Embed an native, frictionless multi-step consultation request form directly on the homepage instead of relying solely on Zocdoc redirects."
+    }
+  },
+  "biggestOpportunity": "For Flossy Smiles Dental Implants & Esthetics in Miami, replacing external booking redirects with an embedded, friction-free native consultation form can significantly lift conversion rates and patient acquisition volume.",
+  "visualAudit": {
+    "source": "dom_heuristic",
+    "hasMobileViewport": false,
+    "hasHorizontalScroll": false,
+    "desktopScreenshot": null,
+    "mobileScreenshot": null,
+    "layoutIssues": [
+      "Site could not be reached via standard HTTP — possible SSL or server configuration issue"
+    ]
+  },
+  "socialProfiles": null,
+  "emailSource": null
+}

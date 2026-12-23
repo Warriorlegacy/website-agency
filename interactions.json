@@ -44270,5 +44270,436 @@
     "direction": "internal",
     "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
     "timestamp": "2026-12-23T07:59:32.118Z"
+  },
+  {
+    "lead_slug": "la-palapa",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-23T10:35:18.884Z"
+  },
+  {
+    "lead_slug": "chinatown",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-23T10:35:19.532Z"
+  },
+  {
+    "lead_slug": "clark-street-dog",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-23T10:35:20.312Z"
+  },
+  {
+    "lead_slug": "lou-malnatis-pizzeria",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-23T10:35:20.844Z"
+  },
+  {
+    "lead_slug": "austin-dental-works",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-23T10:35:21.226Z"
+  },
+  {
+    "lead_slug": "hammons-family-dental",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-23T10:35:21.636Z"
+  },
+  {
+    "lead_slug": "fastbraces",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-23T10:35:21.886Z"
+  },
+  {
+    "lead_slug": "lincoln-square-orthodontics",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-23T10:35:22.327Z"
+  },
+  {
+    "lead_slug": "becker-roofing-company",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-23T10:35:22.642Z"
+  },
+  {
+    "lead_slug": "krosno-inc",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-23T10:35:23.826Z"
+  },
+  {
+    "lead_slug": "new-york-bagel-deli",
+    "action": "audit",
+    "channel": "system",
+    "result": "Score: 3/10",
+    "timestamp": "2026-12-23T10:35:24.396Z"
+  },
+  {
+    "lead_slug": "new-york-bagel-deli",
+    "action": "generate_mvp",
+    "channel": "system",
+    "result": "/demos/new-york-bagel-deli/index.html",
+    "timestamp": "2026-12-23T10:35:24.416Z"
+  },
+  {
+    "lead_slug": "new-york-bagel-deli",
+    "action": "draft_outreach",
+    "channel": "system",
+    "timestamp": "2026-12-23T10:35:28.808Z"
+  },
+  {
+    "lead_slug": "new-york-bagel-deli",
+    "channel": "email",
+    "direction": "outbound",
+    "action": "send_email",
+    "provider": "smtp",
+    "messageId": "smtp-1798022130672",
+    "to": "error-lite+49f7@duckduckgo.com",
+    "subject": "Quick redesign idea for New York Bagel Deli",
+    "timestamp": "2026-12-23T10:35:30.677Z"
+  },
+  {
+    "lead_slug": "new-york-bagel-deli",
+    "action": "send_email",
+    "channel": "email",
+    "direction": "outbound",
+    "provider": "smtp",
+    "timestamp": "2026-12-23T10:35:30.686Z"
+  },
+  {
+    "lead_slug": "kc-dental",
+    "action": "audit",
+    "channel": "system",
+    "result": "Score: 6.2/10",
+    "timestamp": "2026-12-23T10:35:53.995Z"
+  },
+  {
+    "lead_slug": "kc-dental",
+    "action": "generate_mvp",
+    "channel": "system",
+    "result": "/demos/kc-dental/index.html",
+    "timestamp": "2026-12-23T10:35:54.023Z"
+  },
+  {
+    "lead_slug": "kc-dental",
+    "action": "draft_outreach",
+    "channel": "system",
+    "timestamp": "2026-12-23T10:35:58.612Z"
+  },
+  {
+    "lead_slug": "kc-dental",
+    "channel": "email",
+    "direction": "outbound",
+    "action": "send_email",
+    "provider": "smtp",
+    "messageId": "smtp-1798022159533",
+    "to": "info@kcdentalaustin.com",
+    "subject": "Quick redesign idea for KC Dental",
+    "timestamp": "2026-12-23T10:35:59.539Z"
+  },
+  {
+    "lead_slug": "kc-dental",
+    "action": "send_email",
+    "channel": "email",
+    "direction": "outbound",
+    "provider": "smtp",
+    "timestamp": "2026-12-23T10:35:59.548Z"
+  },
+  {
+    "lead_slug": "flossy-smiles-dental-implants-esthetics-dr-gio",
+    "action": "audit",
+    "channel": "system",
+    "result": "Score: 7/10",
+    "timestamp": "2026-12-23T10:36:03.699Z"
+  },
+  {
+    "lead_slug": "flossy-smiles-dental-implants-esthetics-dr-gio",
+    "action": "generate_mvp",
+    "channel": "system",
+    "result": "/demos/flossy-smiles-dental-implants-esthetics-dr-gio/index.html",
+    "timestamp": "2026-12-23T10:36:03.720Z"
+  },
+  {
+    "lead_slug": "flossy-smiles-dental-implants-esthetics-dr-gio",
+    "action": "draft_outreach",
+    "channel": "system",
+    "timestamp": "2026-12-23T10:36:07.602Z"
+  },
+  {
+    "lead_slug": "flossy-smiles-dental-implants-esthetics-dr-gio",
+    "channel": "email",
+    "direction": "outbound",
+    "action": "send_email",
+    "provider": "smtp",
+    "messageId": "smtp-1798022168397",
+    "to": "error-lite+49f7@duckduckgo.com",
+    "subject": "Quick redesign idea for Flossy Smiles Dental Implants & Esthetics: Dr. Gio",
+    "timestamp": "2026-12-23T10:36:08.402Z"
+  },
+  {
+    "lead_slug": "flossy-smiles-dental-implants-esthetics-dr-gio",
+    "action": "send_email",
+    "channel": "email",
+    "direction": "outbound",
+    "provider": "smtp",
+    "timestamp": "2026-12-23T10:36:08.412Z"
+  },
+  {
+    "lead_slug": "dr-fred-purcell-general-dentistry",
+    "action": "audit",
+    "channel": "system",
+    "result": "Score: 5.4/10",
+    "timestamp": "2026-12-23T10:36:10.460Z"
+  },
+  {
+    "lead_slug": "dr-fred-purcell-general-dentistry",
+    "action": "generate_mvp",
+    "channel": "system",
+    "result": "/demos/dr-fred-purcell-general-dentistry/index.html",
+    "timestamp": "2026-12-23T10:36:10.479Z"
+  },
+  {
+    "lead_slug": "dr-fred-purcell-general-dentistry",
+    "action": "draft_outreach",
+    "channel": "system",
+    "timestamp": "2026-12-23T10:36:14.543Z"
+  },
+  {
+    "lead_slug": "dr-fred-purcell-general-dentistry",
+    "channel": "email",
+    "direction": "outbound",
+    "action": "send_email",
+    "provider": "smtp",
+    "messageId": "smtp-1798022175232",
+    "to": "error-lite+49f7@duckduckgo.com",
+    "subject": "Quick redesign idea for Dr Fred Purcell General Dentistry",
+    "timestamp": "2026-12-23T10:36:15.238Z"
+  },
+  {
+    "lead_slug": "dr-fred-purcell-general-dentistry",
+    "action": "send_email",
+    "channel": "email",
+    "direction": "outbound",
+    "provider": "smtp",
+    "timestamp": "2026-12-23T10:36:15.247Z"
+  },
+  {
+    "lead_slug": "j-kim-dental-ltd",
+    "action": "audit",
+    "channel": "system",
+    "result": "Score: 5.4/10",
+    "timestamp": "2026-12-23T10:36:17.496Z"
+  },
+  {
+    "lead_slug": "j-kim-dental-ltd",
+    "action": "generate_mvp",
+    "channel": "system",
+    "result": "/demos/j-kim-dental-ltd/index.html",
+    "timestamp": "2026-12-23T10:36:17.516Z"
+  },
+  {
+    "lead_slug": "j-kim-dental-ltd",
+    "action": "draft_outreach",
+    "channel": "system",
+    "timestamp": "2026-12-23T10:36:21.847Z"
+  },
+  {
+    "lead_slug": "j-kim-dental-ltd",
+    "channel": "email",
+    "direction": "outbound",
+    "action": "send_email",
+    "provider": "smtp",
+    "messageId": "smtp-1798022182626",
+    "to": "error-lite+49f7@duckduckgo.com",
+    "subject": "Quick redesign idea for J Kim Dental Ltd",
+    "timestamp": "2026-12-23T10:36:22.632Z"
+  },
+  {
+    "lead_slug": "j-kim-dental-ltd",
+    "action": "send_email",
+    "channel": "email",
+    "direction": "outbound",
+    "provider": "smtp",
+    "timestamp": "2026-12-23T10:36:22.641Z"
+  },
+  {
+    "lead_slug": "dentalworks",
+    "action": "audit",
+    "channel": "system",
+    "result": "Score: 3/10",
+    "timestamp": "2026-12-23T10:36:23.502Z"
+  },
+  {
+    "lead_slug": "dentalworks",
+    "action": "generate_mvp",
+    "channel": "system",
+    "result": "/demos/dentalworks/index.html",
+    "timestamp": "2026-12-23T10:36:23.522Z"
+  },
+  {
+    "lead_slug": "dentalworks",
+    "action": "draft_outreach",
+    "channel": "system",
+    "timestamp": "2026-12-23T10:36:27.435Z"
+  },
+  {
+    "lead_slug": "dentalworks",
+    "channel": "email",
+    "direction": "outbound",
+    "action": "send_email",
+    "provider": "smtp",
+    "messageId": "smtp-1798022188302",
+    "to": "error-lite+49f7@duckduckgo.com",
+    "subject": "Quick redesign idea for DentalWorks",
+    "timestamp": "2026-12-23T10:36:28.308Z"
+  },
+  {
+    "lead_slug": "dentalworks",
+    "action": "send_email",
+    "channel": "email",
+    "direction": "outbound",
+    "provider": "smtp",
+    "timestamp": "2026-12-23T10:36:28.318Z"
+  },
+  {
+    "lead_slug": "benjamin-moore-paints",
+    "action": "audit",
+    "channel": "system",
+    "result": "Score: 6/10",
+    "timestamp": "2026-12-23T10:36:30.735Z"
+  },
+  {
+    "lead_slug": "benjamin-moore-paints",
+    "action": "generate_mvp",
+    "channel": "system",
+    "result": "/demos/benjamin-moore-paints/index.html",
+    "timestamp": "2026-12-23T10:36:30.755Z"
+  },
+  {
+    "lead_slug": "benjamin-moore-paints",
+    "action": "draft_outreach",
+    "channel": "system",
+    "timestamp": "2026-12-23T10:36:33.846Z"
+  },
+  {
+    "lead_slug": "benjamin-moore-paints",
+    "channel": "email",
+    "direction": "outbound",
+    "action": "send_email",
+    "provider": "smtp",
+    "messageId": "smtp-1798022194620",
+    "to": "error-lite+49f7@duckduckgo.com",
+    "subject": "Quick redesign idea for Benjamin Moore Paints",
+    "timestamp": "2026-12-23T10:36:34.626Z"
+  },
+  {
+    "lead_slug": "benjamin-moore-paints",
+    "action": "send_email",
+    "channel": "email",
+    "direction": "outbound",
+    "provider": "smtp",
+    "timestamp": "2026-12-23T10:36:34.636Z"
+  },
+  {
+    "lead_slug": "northwest-fence-iron",
+    "action": "audit",
+    "channel": "system",
+    "result": "Score: 7/10",
+    "timestamp": "2026-12-23T10:36:37.391Z"
+  },
+  {
+    "lead_slug": "northwest-fence-iron",
+    "action": "generate_mvp",
+    "channel": "system",
+    "result": "/demos/northwest-fence-iron/index.html",
+    "timestamp": "2026-12-23T10:36:37.411Z"
+  },
+  {
+    "lead_slug": "northwest-fence-iron",
+    "action": "draft_outreach",
+    "channel": "system",
+    "timestamp": "2026-12-23T10:36:51.788Z"
+  },
+  {
+    "lead_slug": "northwest-fence-iron",
+    "channel": "email",
+    "direction": "outbound",
+    "action": "send_email",
+    "provider": "smtp",
+    "messageId": "smtp-1798022212604",
+    "to": "error-lite+49f7@duckduckgo.com",
+    "subject": "Quick redesign idea for Northwest Fence & Iron",
+    "timestamp": "2026-12-23T10:36:52.610Z"
+  },
+  {
+    "lead_slug": "northwest-fence-iron",
+    "action": "send_email",
+    "channel": "email",
+    "direction": "outbound",
+    "provider": "smtp",
+    "timestamp": "2026-12-23T10:36:52.620Z"
+  },
+  {
+    "lead_slug": "austin-air-conditioning-repair",
+    "action": "audit",
+    "channel": "system",
+    "result": "Score: 4.2/10",
+    "timestamp": "2026-12-23T10:36:55.429Z"
+  },
+  {
+    "lead_slug": "austin-air-conditioning-repair",
+    "action": "generate_mvp",
+    "channel": "system",
+    "result": "/demos/austin-air-conditioning-repair/index.html",
+    "timestamp": "2026-12-23T10:36:55.451Z"
+  },
+  {
+    "lead_slug": "austin-air-conditioning-repair",
+    "action": "draft_outreach",
+    "channel": "system",
+    "timestamp": "2026-12-23T10:37:00.160Z"
+  },
+  {
+    "lead_slug": "austin-air-conditioning-repair",
+    "channel": "email",
+    "direction": "outbound",
+    "action": "send_email",
+    "provider": "smtp",
+    "messageId": "smtp-1798022220939",
+    "to": "error-lite+49f7@duckduckgo.com",
+    "subject": "Quick redesign idea for Austin Air Conditioning & Repair",
+    "timestamp": "2026-12-23T10:37:00.944Z"
+  },
+  {
+    "lead_slug": "austin-air-conditioning-repair",
+    "action": "send_email",
+    "channel": "email",
+    "direction": "outbound",
+    "provider": "smtp",
+    "timestamp": "2026-12-23T10:37:00.954Z"
   }
 ]

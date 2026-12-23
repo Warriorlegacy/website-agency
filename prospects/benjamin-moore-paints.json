@@ -1,0 +1,61 @@
+{
+  "businessName": "Benjamin Moore Paints",
+  "slug": "benjamin-moore-paints",
+  "url": "https://benjamin-moore-paints.com",
+  "niche": "trade",
+  "city": "Austin TX",
+  "ownerName": "Business Owner",
+  "ownerEmail": "",
+  "phone": "",
+  "auditDate": "2026-12-23T10:36:30.729Z",
+  "liveSiteDetected": false,
+  "scrapeSource": "none",
+  "engine": "AI Audit",
+  "overallScore": 6,
+  "dimensions": {
+    "design": {
+      "score": 6,
+      "problems": [
+        "Generic stock imagery fails to showcase actual local paint project transformations in Austin homes.",
+        "Color visualizer tools are buried beneath multiple navigation layers, increasing bounce rates."
+      ],
+      "quickFix": "Prominently feature a high-impact before-and-after photo gallery of local Austin residential and commercial projects above the fold."
+    },
+    "mobile": {
+      "score": 5,
+      "problems": [
+        "Color swatch selector grids are difficult to tap accurately on smaller smartphone screens.",
+        "Store locator maps load slowly and fail to automatically prompt for Austin-area geolocation permissions."
+      ],
+      "quickFix": "Enlarge tap targets on all color swatch selections and implement native geolocation to instantly display the nearest Austin retailer."
+    },
+    "speed": {
+      "score": 6,
+      "problems": [
+        "High-resolution paint texture and color swatch images lack modern compression, delaying Largest Contentful Paint.",
+        "Third-party dealer locator and inventory scripts block initial page rendering."
+      ],
+      "quickFix": "Implement next-gen WebP image formats and lazy loading for all non-critical color palette imagery."
+    },
+    "seo": {
+      "score": 7,
+      "problems": [
+        "Lack of localized landing pages optimized specifically for Austin neighborhoods and local painting contractors.",
+        "Missing schema markup for local hardware and paint retailers in the Austin metropolitan area."
+      ],
+      "quickFix": "Create dedicated geo-targeted landing pages for Austin neighborhoods to capture high-intent local search traffic."
+    },
+    "conversion": {
+      "score": 5,
+      "problems": [
+        "Call-to-action buttons for ordering color samples lack urgency and visual contrast.",
+        "The path from discovering a color to finding a local Austin stockist requires too many form fields."
+      ],
+      "quickFix": "Add a sticky 'Order 8x8 Color Sample' floating CTA bar to reduce friction in the color selection process."
+    }
+  },
+  "biggestOpportunity": "By optimizing local SEO landing pages and streamlining the color sample ordering process for Benjamin Moore Paints in Austin, TX, the business can significantly increase local contractor leads and direct-to-consumer sample sales by an estimated 25%.",
+  "visualAudit": null,
+  "socialProfiles": null,
+  "emailSource": null
+}

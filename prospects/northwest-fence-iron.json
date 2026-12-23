@@ -1,0 +1,70 @@
+{
+  "businessName": "Northwest Fence & Iron",
+  "slug": "northwest-fence-iron",
+  "url": "https://www.nwiron.com/",
+  "niche": "trade",
+  "city": "Austin TX",
+  "ownerName": "Business Owner",
+  "ownerEmail": "",
+  "phone": "",
+  "auditDate": "2026-12-23T10:36:37.384Z",
+  "liveSiteDetected": true,
+  "scrapeSource": "jina",
+  "engine": "AI Audit",
+  "overallScore": 7,
+  "dimensions": {
+    "design": {
+      "score": 7,
+      "problems": [
+        "Navigation structure contains deeply nested dropdowns which can clutter the visual hierarchy.",
+        "The value proposition headline blends generic contractor phrasing with standard layout elements."
+      ],
+      "quickFix": "Streamline the top navigation bar to reduce dropdown friction and highlight top revenue-generating services directly."
+    },
+    "mobile": {
+      "score": 6,
+      "problems": [
+        "Design lacks modern mobile-first conversion hierarchy",
+        "Extensive menu hierarchy with dual 'back' links makes mobile navigation clunky and prone to mis-clicks."
+      ],
+      "quickFix": "Implement a simplified mobile hamburger menu with a persistent sticky 'Call Us & Get Quote' footer bar."
+    },
+    "speed": {
+      "score": 7,
+      "problems": [
+        "Usage of WebP image assets helps performance, but heavy third-party instant quoting widgets can block main thread rendering.",
+        "Gallery tabs loading multiple high-resolution iron and wood fence photos may delay initial page interactivity."
+      ],
+      "quickFix": "Defer the loading of third-party quoting widgets and implement lazy-loading for all gallery portfolio images."
+    },
+    "seo": {
+      "score": 8,
+      "problems": [
+        "Title tag correctly targets Austin, but meta descriptions and localized schema markup could be more aggressively optimized for regional suburbs.",
+        "Internal linking relies heavily on generic anchor text rather than keyword-rich geographic variations."
+      ],
+      "quickFix": "Add explicit LocalBusiness schema markup and enrich internal links with local keywords such as 'Austin fence contractor'."
+    },
+    "conversion": {
+      "score": 7,
+      "problems": [
+        "Call-to-action hierarchy splits attention between an instant online quote and a free consultation without clear prioritization.",
+        "Lack of visible trust signals (reviews, guarantees, or badges) directly adjacent to the primary conversion buttons."
+      ],
+      "quickFix": "Place star ratings and customer review snippets directly next to the 'Get Instant Online Quote' and consultation buttons."
+    }
+  },
+  "biggestOpportunity": "For Northwest Fence & Iron in Austin, optimizing the conversion path between the instant quote tool and mobile experience will capture more high-intent local traffic, potentially increasing quote form submissions by 25%.",
+  "visualAudit": {
+    "source": "dom_heuristic",
+    "hasMobileViewport": true,
+    "hasHorizontalScroll": false,
+    "desktopScreenshot": null,
+    "mobileScreenshot": null,
+    "layoutIssues": [
+      "Design lacks modern mobile-first conversion hierarchy"
+    ]
+  },
+  "socialProfiles": null,
+  "emailSource": null
+}

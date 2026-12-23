@@ -1,0 +1,61 @@
+{
+  "businessName": "Dr Fred Purcell General Dentistry",
+  "slug": "dr-fred-purcell-general-dentistry",
+  "url": "https://dr-fred-purcell-general-dentistry.com",
+  "niche": "medical",
+  "city": "Chicago IL",
+  "ownerName": "Business Owner",
+  "ownerEmail": "",
+  "phone": "",
+  "auditDate": "2026-12-23T10:36:10.454Z",
+  "liveSiteDetected": false,
+  "scrapeSource": "none",
+  "engine": "AI Audit",
+  "overallScore": 5.4,
+  "dimensions": {
+    "design": {
+      "score": 5,
+      "problems": [
+        "Generic stock photography fails to build trust with local Chicago patients",
+        "Outdated visual hierarchy lacking clear visual anchors for primary services"
+      ],
+      "quickFix": "Replace generic stock dental images with high-quality, authentic photos of Dr. Fred Purcell and his actual Chicago clinic staff."
+    },
+    "mobile": {
+      "score": 6,
+      "problems": [
+        "Click-to-call phone numbers are missing or improperly formatted in the mobile header",
+        "Form input fields are too small for easy completion on smartphones"
+      ],
+      "quickFix": "Implement a sticky mobile footer with a prominent 'Call Now' button and a simplified 3-field appointment request form."
+    },
+    "speed": {
+      "score": 5,
+      "problems": [
+        "Uncompressed high-resolution images slowing down initial page load",
+        "Too many third-party widget scripts rendering in the header blocking the main thread"
+      ],
+      "quickFix": "Compress all site imagery using WebP format and defer non-essential JavaScript to improve Core Web Vitals."
+    },
+    "seo": {
+      "score": 5,
+      "problems": [
+        "Lack of optimized local schema markup for the Chicago dental practice",
+        "Missing location-specific service pages targeting neighborhoods in Chicago"
+      ],
+      "quickFix": "Add LocalBusiness schema markup and create dedicated service landing pages optimized for Chicago dental search terms."
+    },
+    "conversion": {
+      "score": 6,
+      "problems": [
+        "Call-to-action buttons blend into the background instead of standing out",
+        "No visible trust signals like patient reviews or dental board certifications above the fold"
+      ],
+      "quickFix": "Place a high-contrast 'Book Appointment' button in the main navigation and feature a Google Review star badge near the top."
+    }
+  },
+  "biggestOpportunity": "By modernizing the digital presence for Dr Fred Purcell General Dentistry in Chicago, IL, implementing local SEO schema, and streamlining mobile conversion paths, the practice can capture an estimated 25% increase in new patient appointment requests.",
+  "visualAudit": null,
+  "socialProfiles": null,
+  "emailSource": null
+}

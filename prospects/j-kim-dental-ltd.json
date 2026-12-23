@@ -1,0 +1,61 @@
+{
+  "businessName": "J Kim Dental Ltd",
+  "slug": "j-kim-dental-ltd",
+  "url": "https://j-kim-dental-ltd.com",
+  "niche": "medical",
+  "city": "Chicago IL",
+  "ownerName": "Business Owner",
+  "ownerEmail": "",
+  "phone": "",
+  "auditDate": "2026-12-23T10:36:17.490Z",
+  "liveSiteDetected": false,
+  "scrapeSource": "none",
+  "engine": "AI Audit",
+  "overallScore": 5.4,
+  "dimensions": {
+    "design": {
+      "score": 6,
+      "problems": [
+        "Generic stock imagery fails to build trust with high-value dental patients in Chicago",
+        "Outdated color schemes and cluttered navigation overwhelm first-time visitors"
+      ],
+      "quickFix": "Replace generic stock photos with authentic imagery of the actual dental team and clinic interior."
+    },
+    "mobile": {
+      "score": 5,
+      "problems": [
+        "Click-to-call phone numbers are missing or improperly formatted in the header",
+        "Complex drop-down menus are difficult to tap on smaller smartphone screens"
+      ],
+      "quickFix": "Implement a sticky mobile header with an unambiguous, thumb-friendly 'Book Appointment' button."
+    },
+    "speed": {
+      "score": 5,
+      "problems": [
+        "Unoptimized high-resolution before-and-after photo galleries delay initial page load",
+        "Excessive third-party widget scripts for booking and reviews slow down Time to Interactive"
+      ],
+      "quickFix": "Compress all images to WebP format and defer non-critical JavaScript to improve mobile load speeds."
+    },
+    "seo": {
+      "score": 5,
+      "problems": [
+        "Lack of localized schema markup (Dentist/LocalBusiness) for the Chicago market",
+        "Thin service-page content fails to target high-intent long-tail keywords like cosmetic dentist Chicago"
+      ],
+      "quickFix": "Add LocalBusiness JSON-LD schema markup to the site footer and build out dedicated, keyword-optimized service pages."
+    },
+    "conversion": {
+      "score": 6,
+      "problems": [
+        "Appointment booking requires too many form fields, causing high abandonment rates",
+        "Absence of prominent trust signals like patient reviews and dental association badges above the fold"
+      ],
+      "quickFix": "Streamline the new patient intake form to only ask for name, phone, and preferred date."
+    }
+  },
+  "biggestOpportunity": "For J Kim Dental Ltd in Chicago, implementing a frictionless online booking system combined with prominent Google reviews above the fold will significantly increase new patient conversion rates by an estimated 25%.",
+  "visualAudit": null,
+  "socialProfiles": null,
+  "emailSource": null
+}

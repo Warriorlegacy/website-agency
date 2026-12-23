@@ -372,5 +372,158 @@
     "scheduledAt": "2026-12-21T11:58:58.130Z",
     "status": "queued",
     "createdAt": "2026-12-21T10:58:58.130Z"
+  },
+  {
+    "id": "post_new-york-bagel-deli_1798022125605",
+    "slug": "new-york-bagel-deli",
+    "businessName": "New York Bagel Deli",
+    "niche": "restaurant",
+    "city": "Miami FL",
+    "demoUrl": "https://warriorlegacy.github.io/website-agency/demos/new-york-bagel-deli/index.html",
+    "caption": "🍽️ Just built a modern website redesign for New York Bagel Deli in Miami FL! Mobile-first, fast, and designed to convert. Check it out: https://warriorlegacy.github.io/website-agency/demos/new-york-bagel-deli/index.html #WebDesign #RestaurantMarketing",
+    "platforms": [
+      "linkedin",
+      "x",
+      "instagram"
+    ],
+    "scheduledAt": "2026-12-23T11:35:25.605Z",
+    "status": "queued",
+    "createdAt": "2026-12-23T10:35:25.605Z"
+  },
+  {
+    "id": "post_kc-dental_1798022155803",
+    "slug": "kc-dental",
+    "businessName": "KC Dental",
+    "niche": "medical",
+    "city": "Austin TX",
+    "demoUrl": "https://warriorlegacy.github.io/website-agency/demos/kc-dental/index.html",
+    "caption": "🏥 New project spotlight: KC Dental in Austin TX got a complete website overhaul. Patient-friendly, SEO-optimized, and blazing fast: https://warriorlegacy.github.io/website-agency/demos/kc-dental/index.html #HealthcareWeb #DentalDesign",
+    "platforms": [
+      "linkedin",
+      "x",
+      "instagram"
+    ],
+    "scheduledAt": "2026-12-23T11:35:55.803Z",
+    "status": "queued",
+    "createdAt": "2026-12-23T10:35:55.803Z"
+  },
+  {
+    "id": "post_flossy-smiles-dental-implants-esthetics-dr-gio_1798022164376",
+    "slug": "flossy-smiles-dental-implants-esthetics-dr-gio",
+    "businessName": "Flossy Smiles Dental Implants & Esthetics: Dr. Gio",
+    "niche": "medical",
+    "city": "Miami FL",
+    "demoUrl": "https://warriorlegacy.github.io/website-agency/demos/flossy-smiles-dental-implants-esthetics-dr-gio/index.html",
+    "caption": "🏥 New project spotlight: Flossy Smiles Dental Implants & Esthetics: Dr. Gio in Miami FL got a complete website overhaul. Patient-friendly, SEO-optimized, and blazing fast: https://warriorlegacy.github.io/website-agency/demos/flossy-smiles-dental-implants-esthetics-dr-gio/index.html #HealthcareWeb #DentalDesign",
+    "platforms": [
+      "linkedin",
+      "x",
+      "instagram"
+    ],
+    "scheduledAt": "2026-12-23T11:36:04.376Z",
+    "status": "queued",
+    "createdAt": "2026-12-23T10:36:04.376Z"
+  },
+  {
+    "id": "post_dr-fred-purcell-general-dentistry_1798022171742",
+    "slug": "dr-fred-purcell-general-dentistry",
+    "businessName": "Dr Fred Purcell General Dentistry",
+    "niche": "medical",
+    "city": "Chicago IL",
+    "demoUrl": "https://warriorlegacy.github.io/website-agency/demos/dr-fred-purcell-general-dentistry/index.html",
+    "caption": "🏥 New project spotlight: Dr Fred Purcell General Dentistry in Chicago IL got a complete website overhaul. Patient-friendly, SEO-optimized, and blazing fast: https://warriorlegacy.github.io/website-agency/demos/dr-fred-purcell-general-dentistry/index.html #HealthcareWeb #DentalDesign",
+    "platforms": [
+      "linkedin",
+      "x",
+      "instagram"
+    ],
+    "scheduledAt": "2026-12-23T11:36:11.742Z",
+    "status": "queued",
+    "createdAt": "2026-12-23T10:36:11.742Z"
+  },
+  {
+    "id": "post_j-kim-dental-ltd_1798022178823",
+    "slug": "j-kim-dental-ltd",
+    "businessName": "J Kim Dental Ltd",
+    "niche": "medical",
+    "city": "Chicago IL",
+    "demoUrl": "https://warriorlegacy.github.io/website-agency/demos/j-kim-dental-ltd/index.html",
+    "caption": "🏥 New project spotlight: J Kim Dental Ltd in Chicago IL got a complete website overhaul. Patient-friendly, SEO-optimized, and blazing fast: https://warriorlegacy.github.io/website-agency/demos/j-kim-dental-ltd/index.html #HealthcareWeb #DentalDesign",
+    "platforms": [
+      "linkedin",
+      "x",
+      "instagram"
+    ],
+    "scheduledAt": "2026-12-23T11:36:18.823Z",
+    "status": "queued",
+    "createdAt": "2026-12-23T10:36:18.823Z"
+  },
+  {
+    "id": "post_dentalworks_1798022184832",
+    "slug": "dentalworks",
+    "businessName": "DentalWorks",
+    "niche": "medical",
+    "city": "Chicago IL",
+    "demoUrl": "https://warriorlegacy.github.io/website-agency/demos/dentalworks/index.html",
+    "caption": "🏥 New project spotlight: DentalWorks in Chicago IL got a complete website overhaul. Patient-friendly, SEO-optimized, and blazing fast: https://warriorlegacy.github.io/website-agency/demos/dentalworks/index.html #HealthcareWeb #DentalDesign",
+    "platforms": [
+      "linkedin",
+      "x",
+      "instagram"
+    ],
+    "scheduledAt": "2026-12-23T11:36:24.832Z",
+    "status": "queued",
+    "createdAt": "2026-12-23T10:36:24.832Z"
+  },
+  {
+    "id": "post_benjamin-moore-paints_1798022191384",
+    "slug": "benjamin-moore-paints",
+    "businessName": "Benjamin Moore Paints",
+    "niche": "trade",
+    "city": "Austin TX",
+    "demoUrl": "https://warriorlegacy.github.io/website-agency/demos/benjamin-moore-paints/index.html",
+    "caption": "🔧 Another happy client: Benjamin Moore Paints in Austin TX now has a website that works as hard as they do. Tap-to-call, mobile-first: https://warriorlegacy.github.io/website-agency/demos/benjamin-moore-paints/index.html #ContractorMarketing #LocalSEO",
+    "platforms": [
+      "linkedin",
+      "x",
+      "instagram"
+    ],
+    "scheduledAt": "2026-12-23T11:36:31.384Z",
+    "status": "queued",
+    "createdAt": "2026-12-23T10:36:31.384Z"
+  },
+  {
+    "id": "post_northwest-fence-iron_1798022208887",
+    "slug": "northwest-fence-iron",
+    "businessName": "Northwest Fence & Iron",
+    "niche": "trade",
+    "city": "Austin TX",
+    "demoUrl": "https://warriorlegacy.github.io/website-agency/demos/northwest-fence-iron/index.html",
+    "caption": "🔧 Another happy client: Northwest Fence & Iron in Austin TX now has a website that works as hard as they do. Tap-to-call, mobile-first: https://warriorlegacy.github.io/website-agency/demos/northwest-fence-iron/index.html #ContractorMarketing #LocalSEO",
+    "platforms": [
+      "linkedin",
+      "x",
+      "instagram"
+    ],
+    "scheduledAt": "2026-12-23T11:36:48.887Z",
+    "status": "queued",
+    "createdAt": "2026-12-23T10:36:48.887Z"
+  },
+  {
+    "id": "post_austin-air-conditioning-repair_1798022217051",
+    "slug": "austin-air-conditioning-repair",
+    "businessName": "Austin Air Conditioning & Repair",
+    "niche": "trade",
+    "city": "Austin TX",
+    "demoUrl": "https://warriorlegacy.github.io/website-agency/demos/austin-air-conditioning-repair/index.html",
+    "caption": "🔧 Another happy client: Austin Air Conditioning & Repair in Austin TX now has a website that works as hard as they do. Tap-to-call, mobile-first: https://warriorlegacy.github.io/website-agency/demos/austin-air-conditioning-repair/index.html #ContractorMarketing #LocalSEO",
+    "platforms": [
+      "linkedin",
+      "x",
+      "instagram"
+    ],
+    "scheduledAt": "2026-12-23T11:36:57.051Z",
+    "status": "queued",
+    "createdAt": "2026-12-23T10:36:57.051Z"
   }
 ]
