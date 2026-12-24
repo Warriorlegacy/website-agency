@@ -45437,5 +45437,104 @@
     "direction": "outbound",
     "provider": "smtp",
     "timestamp": "2026-12-24T10:46:33.388Z"
+  },
+  {
+    "lead_slug": "la-palapa",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-24T11:02:34.950Z"
+  },
+  {
+    "lead_slug": "lou-malnatis-pizzeria",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-24T11:02:36.474Z"
+  },
+  {
+    "lead_slug": "austin-dental-works",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-24T11:02:36.872Z"
+  },
+  {
+    "lead_slug": "hammons-family-dental",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-24T11:02:37.150Z"
+  },
+  {
+    "lead_slug": "fastbraces",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-24T11:02:37.432Z"
+  },
+  {
+    "lead_slug": "lincoln-square-orthodontics",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-24T11:02:37.712Z"
+  },
+  {
+    "lead_slug": "becker-roofing-company",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-24T11:02:37.948Z"
+  },
+  {
+    "lead_slug": "krosno-inc",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-24T11:02:38.723Z"
+  },
+  {
+    "lead_slug": "northwest-fence-iron",
+    "action": "voice_call",
+    "channel": "voice_ai",
+    "direction": "outbound",
+    "provider": "deterministic_simulation",
+    "outcome": "demo_reviewed",
+    "duration_sec": 95,
+    "summary": "Owner agreed to review live demo website",
+    "timestamp": "2026-12-24T11:02:39.925Z"
+  },
+  {
+    "lead_slug": "austin-air-conditioning-repair",
+    "action": "voice_call",
+    "channel": "voice_ai",
+    "direction": "outbound",
+    "provider": "ai_simulation",
+    "outcome": "demo_reviewed",
+    "duration_sec": 95,
+    "summary": "Alex pitched a pre-built website demo for Austin Air Conditioning & Repair, addressed cost and time concerns, and the owner agreed to check out the $750 demo link.",
+    "transcript": "ALEX: Hi Jordan, this is Alex with Apex AI Web Studio. I was checking out Austin Air Conditioning & Repair, saw your great 4.7-star rating, and noticed your current website could use a modern mobile-friendly upgrade. I actually went ahead and built a brand new demo for you already. Do you have two minutes to hear how it looks?\nOWNER: I'm in the middle of dispatching techs right now and I'm pretty busy. How did you find us, and how much is this going to cost me?\nALEX: Totally understand you're swamped, Jordan. I found you while looking for top local AC companies in Austin. As for cost, it's a simple flat $750 package for the complete redesign. You can check out the live demo right now at http://localhost:3030/demos/austin-air-conditioning-repair/index.html on your phone.\nOWNER: Oh, wow, you actually built one already? $750 isn't bad at all. Send me that link via text or email and I will pull it up on my phone as soon as I finish dispatching this crew.",
+    "timestamp": "2026-12-24T11:02:42.084Z"
+  },
+  {
+    "lead_slug": "jollibee",
+    "action": "voice_call",
+    "channel": "voice_ai",
+    "direction": "outbound",
+    "provider": "ai_simulation",
+    "outcome": "demo_reviewed",
+    "duration_sec": 140,
+    "summary": "Alex pitched a pre-built website demo and $750 flat package to the busy Jollibee owner, who agreed to review the site.",
+    "transcript": "ALEX: Hi Jordan, this is Alex with Apex AI Web Studio. I noticed your Chicago Jollibee location has fantastic 4.7-star reviews, but you don't currently have a dedicated local website. We actually built a custom modern site demo for you already. Do you have two minutes to hear how it can bring in more online orders?\nOWNER: I'm in the middle of the lunch rush and pretty busy right now. How did you even find us, and how much is this going to cost me?\nALEX: I completely understand the lunch rush! We spotted your great reviews online and wanted to help you capture more direct delivery and pickup traffic. There's no obligation, but we put together a live preview at http://localhost:3030/demos/jollibee/index.html. It's a complete, mobile-optimized site ready to go for a flat one-time package of $750 with no monthly retainers.\nOWNER: Oh, a flat $750 without monthly fees isn't bad at all. Send me the link or I'll pull it up right after the rush. Let's touch base in ten minutes to go over it.",
+    "timestamp": "2026-12-24T11:02:43.667Z"
   }
 ]
