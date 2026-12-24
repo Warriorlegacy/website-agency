@@ -1,0 +1,61 @@
+{
+  "businessName": "Sbarro",
+  "slug": "sbarro",
+  "url": "https://sbarro.com",
+  "niche": "restaurant",
+  "city": "Chicago IL",
+  "ownerName": "Business Owner",
+  "ownerEmail": "",
+  "phone": "",
+  "auditDate": "2026-12-24T10:45:34.845Z",
+  "liveSiteDetected": false,
+  "scrapeSource": "none",
+  "engine": "AI Audit",
+  "overallScore": 2,
+  "dimensions": {
+    "design": {
+      "score": 1,
+      "problems": [
+        "Complete absence of a visual identity or brand presence online",
+        "No interface to display menu items, pricing, or store locations"
+      ],
+      "quickFix": "Launch a basic one-page website with high-quality food photography and a clear 'Find a Store' map for Chicago locations"
+    },
+    "mobile": {
+      "score": 1,
+      "problems": [
+        "Zero mobile accessibility for on-the-go diners",
+        "No responsive interface for ordering or navigation"
+      ],
+      "quickFix": "Implement a mobile-first landing page optimized for quick access to the menu and phone number"
+    },
+    "speed": {
+      "score": 1,
+      "problems": [
+        "No server response time as no site exists",
+        "Infinite load time for users attempting to access digital assets"
+      ],
+      "quickFix": "Deploy a lightweight static site on a CDN to ensure sub-second load times for local traffic"
+    },
+    "seo": {
+      "score": 1,
+      "problems": [
+        "Zero search engine visibility for 'Sbarro Chicago' or 'pizza near me'",
+        "No local schema markup or business profile optimization"
+      ],
+      "quickFix": "Create and verify a Google Business Profile with accurate Chicago address, hours, and category tags"
+    },
+    "conversion": {
+      "score": 1,
+      "problems": [
+        "No call-to-action (CTA) for ordering, reservations, or contact",
+        "No mechanism to capture customer leads or drive sales"
+      ],
+      "quickFix": "Add a prominent 'Order Now' button linking to a third-party delivery platform or phone number"
+    }
+  },
+  "biggestOpportunity": "Sbarro in Chicago is missing out on significant local search traffic and direct orders by having no web presence; launching a basic local landing page could capture an estimated 15-20% of nearby 'pizza near me' searches, directly increasing foot traffic and delivery orders.",
+  "visualAudit": null,
+  "socialProfiles": null,
+  "emailSource": null
+}

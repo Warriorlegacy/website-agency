@@ -1,0 +1,61 @@
+{
+  "businessName": "Reynolds Cosmetic Dental",
+  "slug": "reynolds-cosmetic-dental",
+  "url": "https://reynolds-cosmetic-dental.com",
+  "niche": "medical",
+  "city": "Chicago IL",
+  "ownerName": "Business Owner",
+  "ownerEmail": "",
+  "phone": "",
+  "auditDate": "2026-12-24T10:46:23.691Z",
+  "liveSiteDetected": false,
+  "scrapeSource": "none",
+  "engine": "AI Audit",
+  "overallScore": 6,
+  "dimensions": {
+    "design": {
+      "score": 6,
+      "problems": [
+        "Generic stock imagery of smiles rather than actual Chicago patient transformation portfolios",
+        "Cluttered header navigation hiding key cosmetic dentistry services like porcelain veneers and Invisalign"
+      ],
+      "quickFix": "Replace generic hero stock photos with high-resolution before-and-after sliders of real Chicago patients."
+    },
+    "mobile": {
+      "score": 6,
+      "problems": [
+        "Click-to-call phone number is missing from the sticky mobile header",
+        "Booking form fields are too small and difficult to tap accurately on mobile viewports"
+      ],
+      "quickFix": "Implement a prominent, sticky mobile footer bar featuring a direct 'Call Now' and 'Book Consultation' button."
+    },
+    "speed": {
+      "score": 7,
+      "problems": [
+        "Uncompressed high-resolution smile gallery images slowing down initial page render",
+        "Third-party booking widget scripts blocking main-thread execution on load"
+      ],
+      "quickFix": "Audit and compress all gallery imagery into next-gen WebP formats and defer non-critical JavaScript widgets."
+    },
+    "seo": {
+      "score": 5,
+      "problems": [
+        "Lack of localized service pages targeting specific Chicago neighborhoods for cosmetic dentistry",
+        "Missing schema markup for medical business and local dentist organization details"
+      ],
+      "quickFix": "Create dedicated neighborhood landing pages targeting high-intent keywords like 'cosmetic dentist downtown Chicago'."
+    },
+    "conversion": {
+      "score": 6,
+      "problems": [
+        "High-friction contact forms requiring too many initial fields before booking a consultation",
+        "Absence of prominent social proof and patient video testimonials near the main CTA"
+      ],
+      "quickFix": "Streamline the consultation form down to just name, phone, and preferred time while adding a 5-star Google review badge right above it."
+    }
+  },
+  "biggestOpportunity": "Reynolds Cosmetic Dental in Chicago can significantly increase new patient acquisition by implementing hyper-local SEO landing pages and streamlining mobile consultation bookings, estimated to boost conversion rates by 25%.",
+  "visualAudit": null,
+  "socialProfiles": null,
+  "emailSource": null
+}

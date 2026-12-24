@@ -45094,5 +45094,348 @@
     "direction": "internal",
     "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
     "timestamp": "2026-12-24T02:01:28.154Z"
+  },
+  {
+    "lead_slug": "la-palapa",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-24T10:45:20.122Z"
+  },
+  {
+    "lead_slug": "chinatown",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-24T10:45:20.417Z"
+  },
+  {
+    "lead_slug": "thundercloud-subs",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-24T10:45:20.814Z"
+  },
+  {
+    "lead_slug": "clark-street-dog",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-24T10:45:21.539Z"
+  },
+  {
+    "lead_slug": "lou-malnatis-pizzeria",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-24T10:45:21.922Z"
+  },
+  {
+    "lead_slug": "austin-dental-works",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-24T10:45:22.264Z"
+  },
+  {
+    "lead_slug": "hammons-family-dental",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-24T10:45:22.817Z"
+  },
+  {
+    "lead_slug": "fastbraces",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-24T10:45:23.221Z"
+  },
+  {
+    "lead_slug": "lincoln-square-orthodontics",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-24T10:45:23.521Z"
+  },
+  {
+    "lead_slug": "becker-roofing-company",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-24T10:45:23.945Z"
+  },
+  {
+    "lead_slug": "krosno-inc",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-24T10:45:24.866Z"
+  },
+  {
+    "lead_slug": "pappasitos",
+    "action": "move_to_nurture",
+    "channel": "system",
+    "reason": "Max touches reached (2 outbound touches plus a send_blocked event totaling 3+ interaction attempts) with no reply after 48 hours.",
+    "timestamp": "2026-12-24T10:45:25.504Z"
+  },
+  {
+    "lead_slug": "quiznos",
+    "action": "move_to_nurture",
+    "channel": "system",
+    "reason": "The lead has reached 3 total outbound touches with no reply, which meets the rule to transition to nurture.",
+    "timestamp": "2026-12-24T10:45:26.040Z"
+  },
+  {
+    "lead_slug": "wok-town",
+    "action": "move_to_nurture",
+    "channel": "system",
+    "reason": "The lead has reached 3 total outbound touches without a reply, fitting the rule to move unresponsive leads to nurture.",
+    "timestamp": "2026-12-24T10:45:26.752Z"
+  },
+  {
+    "lead_slug": "jollibee",
+    "action": "audit",
+    "channel": "system",
+    "result": "Score: 3/10",
+    "timestamp": "2026-12-24T10:45:28.777Z"
+  },
+  {
+    "lead_slug": "jollibee",
+    "action": "generate_mvp",
+    "channel": "system",
+    "result": "/demos/jollibee/index.html",
+    "timestamp": "2026-12-24T10:45:28.807Z"
+  },
+  {
+    "lead_slug": "jollibee",
+    "action": "draft_outreach",
+    "channel": "system",
+    "timestamp": "2026-12-24T10:45:32.555Z"
+  },
+  {
+    "lead_slug": "jollibee",
+    "channel": "email",
+    "direction": "outbound",
+    "action": "send_email",
+    "provider": "smtp",
+    "messageId": "smtp-1798109133605",
+    "to": "error-lite+49f7@duckduckgo.com",
+    "subject": "Quick redesign idea for Jollibee",
+    "timestamp": "2026-12-24T10:45:33.613Z"
+  },
+  {
+    "lead_slug": "jollibee",
+    "action": "send_email",
+    "channel": "email",
+    "direction": "outbound",
+    "provider": "smtp",
+    "timestamp": "2026-12-24T10:45:33.628Z"
+  },
+  {
+    "lead_slug": "sbarro",
+    "action": "audit",
+    "channel": "system",
+    "result": "Score: 2/10",
+    "timestamp": "2026-12-24T10:45:34.855Z"
+  },
+  {
+    "lead_slug": "sbarro",
+    "action": "generate_mvp",
+    "channel": "system",
+    "result": "/demos/sbarro/index.html",
+    "timestamp": "2026-12-24T10:45:34.883Z"
+  },
+  {
+    "lead_slug": "sbarro",
+    "action": "draft_outreach",
+    "channel": "system",
+    "timestamp": "2026-12-24T10:46:07.391Z"
+  },
+  {
+    "lead_slug": "sbarro",
+    "channel": "email",
+    "direction": "outbound",
+    "action": "send_email",
+    "provider": "smtp",
+    "messageId": "smtp-1798109168285",
+    "to": "error-lite+49f7@duckduckgo.com",
+    "subject": "Quick redesign idea for Sbarro",
+    "timestamp": "2026-12-24T10:46:08.292Z"
+  },
+  {
+    "lead_slug": "sbarro",
+    "action": "send_email",
+    "channel": "email",
+    "direction": "outbound",
+    "provider": "smtp",
+    "timestamp": "2026-12-24T10:46:08.314Z"
+  },
+  {
+    "lead_slug": "park-place-cafe",
+    "action": "audit",
+    "channel": "system",
+    "result": "Score: 1/10",
+    "timestamp": "2026-12-24T10:46:10.678Z"
+  },
+  {
+    "lead_slug": "park-place-cafe",
+    "action": "generate_mvp",
+    "channel": "system",
+    "result": "/demos/park-place-cafe/index.html",
+    "timestamp": "2026-12-24T10:46:10.708Z"
+  },
+  {
+    "lead_slug": "park-place-cafe",
+    "action": "draft_outreach",
+    "channel": "system",
+    "timestamp": "2026-12-24T10:46:14.144Z"
+  },
+  {
+    "lead_slug": "park-place-cafe",
+    "channel": "email",
+    "direction": "outbound",
+    "action": "send_email",
+    "provider": "smtp",
+    "messageId": "smtp-1798109174696",
+    "to": "error-lite+49f7@duckduckgo.com",
+    "subject": "Quick redesign idea for Park Place Cafe",
+    "timestamp": "2026-12-24T10:46:14.705Z"
+  },
+  {
+    "lead_slug": "park-place-cafe",
+    "action": "send_email",
+    "channel": "email",
+    "direction": "outbound",
+    "provider": "smtp",
+    "timestamp": "2026-12-24T10:46:14.719Z"
+  },
+  {
+    "lead_slug": "julianne-carrara-dmd-ms-limited",
+    "action": "audit",
+    "channel": "system",
+    "result": "Score: 1/10",
+    "timestamp": "2026-12-24T10:46:16.483Z"
+  },
+  {
+    "lead_slug": "julianne-carrara-dmd-ms-limited",
+    "action": "generate_mvp",
+    "channel": "system",
+    "result": "/demos/julianne-carrara-dmd-ms-limited/index.html",
+    "timestamp": "2026-12-24T10:46:16.513Z"
+  },
+  {
+    "lead_slug": "julianne-carrara-dmd-ms-limited",
+    "action": "draft_outreach",
+    "channel": "system",
+    "timestamp": "2026-12-24T10:46:21.005Z"
+  },
+  {
+    "lead_slug": "julianne-carrara-dmd-ms-limited",
+    "channel": "email",
+    "direction": "outbound",
+    "action": "send_email",
+    "provider": "smtp",
+    "messageId": "smtp-1798109181588",
+    "to": "error-lite+49f7@duckduckgo.com",
+    "subject": "Quick redesign idea for Julianne Carrara DMD MS Limited",
+    "timestamp": "2026-12-24T10:46:21.597Z"
+  },
+  {
+    "lead_slug": "julianne-carrara-dmd-ms-limited",
+    "action": "send_email",
+    "channel": "email",
+    "direction": "outbound",
+    "provider": "smtp",
+    "timestamp": "2026-12-24T10:46:21.611Z"
+  },
+  {
+    "lead_slug": "reynolds-cosmetic-dental",
+    "action": "audit",
+    "channel": "system",
+    "result": "Score: 6/10",
+    "timestamp": "2026-12-24T10:46:23.699Z"
+  },
+  {
+    "lead_slug": "reynolds-cosmetic-dental",
+    "action": "generate_mvp",
+    "channel": "system",
+    "result": "/demos/reynolds-cosmetic-dental/index.html",
+    "timestamp": "2026-12-24T10:46:23.729Z"
+  },
+  {
+    "lead_slug": "reynolds-cosmetic-dental",
+    "action": "draft_outreach",
+    "channel": "system",
+    "timestamp": "2026-12-24T10:46:27.901Z"
+  },
+  {
+    "lead_slug": "reynolds-cosmetic-dental",
+    "channel": "email",
+    "direction": "outbound",
+    "action": "send_email",
+    "provider": "smtp",
+    "messageId": "smtp-1798109188549",
+    "to": "error-lite+49f7@duckduckgo.com",
+    "subject": "Quick redesign idea for Reynolds Cosmetic Dental",
+    "timestamp": "2026-12-24T10:46:28.558Z"
+  },
+  {
+    "lead_slug": "reynolds-cosmetic-dental",
+    "action": "send_email",
+    "channel": "email",
+    "direction": "outbound",
+    "provider": "smtp",
+    "timestamp": "2026-12-24T10:46:28.572Z"
+  },
+  {
+    "lead_slug": "advantage-dental",
+    "action": "audit",
+    "channel": "system",
+    "result": "Score: 3/10",
+    "timestamp": "2026-12-24T10:46:29.277Z"
+  },
+  {
+    "lead_slug": "advantage-dental",
+    "action": "generate_mvp",
+    "channel": "system",
+    "result": "/demos/advantage-dental/index.html",
+    "timestamp": "2026-12-24T10:46:29.306Z"
+  },
+  {
+    "lead_slug": "advantage-dental",
+    "action": "draft_outreach",
+    "channel": "system",
+    "timestamp": "2026-12-24T10:46:32.705Z"
+  },
+  {
+    "lead_slug": "advantage-dental",
+    "channel": "email",
+    "direction": "outbound",
+    "action": "send_email",
+    "provider": "smtp",
+    "messageId": "smtp-1798109193366",
+    "to": "error-lite+49f7@duckduckgo.com",
+    "subject": "Quick redesign idea for Advantage Dental",
+    "timestamp": "2026-12-24T10:46:33.374Z"
+  },
+  {
+    "lead_slug": "advantage-dental",
+    "action": "send_email",
+    "channel": "email",
+    "direction": "outbound",
+    "provider": "smtp",
+    "timestamp": "2026-12-24T10:46:33.388Z"
   }
 ]

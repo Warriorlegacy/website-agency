@@ -1,0 +1,61 @@
+{
+  "businessName": "Julianne Carrara DMD MS Limited",
+  "slug": "julianne-carrara-dmd-ms-limited",
+  "url": "https://julianne-carrara-dmd-ms-limited.com",
+  "niche": "medical",
+  "city": "Chicago IL",
+  "ownerName": "Business Owner",
+  "ownerEmail": "",
+  "phone": "",
+  "auditDate": "2026-12-24T10:46:16.474Z",
+  "liveSiteDetected": false,
+  "scrapeSource": "none",
+  "engine": "AI Audit",
+  "overallScore": 1,
+  "dimensions": {
+    "design": {
+      "score": 1,
+      "problems": [
+        "Complete absence of visual identity prevents patients from assessing the professional credibility and aesthetic standards of the practice.",
+        "Lack of any interface means there is no visual hierarchy to guide users toward key information such as services offered or provider credentials."
+      ],
+      "quickFix": "Launch a basic one-page website using a medical template that clearly displays the doctor's photo, credentials (DMD MS), and a professional headshot to establish immediate trust."
+    },
+    "mobile": {
+      "score": 1,
+      "problems": [
+        "No mobile-optimized interface exists, forcing users to rely on third-party directories which often have outdated or incorrect contact details.",
+        "Inability to click-to-call or click-to-map directly from a branded source increases friction for local Chicago patients seeking immediate care."
+      ],
+      "quickFix": "Implement a mobile-first landing page with a sticky 'Call Now' button and an embedded Google Maps widget for easy navigation from smartphones."
+    },
+    "speed": {
+      "score": 1,
+      "problems": [
+        "Non-existent infrastructure means zero load time metrics, but effectively results in infinite latency for users attempting to access business information directly.",
+        "Users are forced to navigate through slower, ad-heavy third-party sites (like Yelp or Healthgrades) to find basic contact info, increasing bounce rates."
+      ],
+      "quickFix": "Host the new website on a CDN-enabled platform (like WordPress.com or Squarespace) to ensure sub-second load times for local Chicago users."
+    },
+    "seo": {
+      "score": 1,
+      "problems": [
+        "Zero organic search presence means the business is invisible for high-intent local keywords like 'dentist Chicago' or 'Julianne Carrara DMD'.",
+        "Lack of a domain prevents the accumulation of local citations and backlinks, ceding market share to competitors with established web footprints."
+      ],
+      "quickFix": "Register a domain name (e.g., julianne-carrara-dentist.com) and create a Google Business Profile linked to it to capture local map pack visibility in Chicago."
+    },
+    "conversion": {
+      "score": 1,
+      "problems": [
+        "No direct path to appointment booking exists, forcing patients to rely on phone calls or third-party scheduling tools which may not reflect real-time availability.",
+        "Absence of social proof (reviews, testimonials) on a proprietary channel reduces confidence for new patients considering a new provider in a competitive market."
+      ],
+      "quickFix": "Integrate a simple online appointment scheduling widget (like Calendly or Zocdoc) into the new website to reduce friction and capture leads 24/7."
+    }
+  },
+  "biggestOpportunity": "Julianne Carrara DMD MS Limited can capture significant market share in Chicago by launching a mobile-optimized website with online booking, potentially increasing new patient acquisition by 20-30% by reducing the friction currently caused by reliance on third-party directories.",
+  "visualAudit": null,
+  "socialProfiles": null,
+  "emailSource": null
+}

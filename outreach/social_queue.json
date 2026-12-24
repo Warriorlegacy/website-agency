@@ -525,5 +525,107 @@
     "scheduledAt": "2026-12-23T11:36:57.051Z",
     "status": "queued",
     "createdAt": "2026-12-23T10:36:57.051Z"
+  },
+  {
+    "id": "post_jollibee_1798109130179",
+    "slug": "jollibee",
+    "businessName": "Jollibee",
+    "niche": "restaurant",
+    "city": "Chicago IL",
+    "demoUrl": "https://warriorlegacy.github.io/website-agency/demos/jollibee/index.html",
+    "caption": "🍽️ Just built a modern website redesign for Jollibee in Chicago IL! Mobile-first, fast, and designed to convert. Check it out: https://warriorlegacy.github.io/website-agency/demos/jollibee/index.html #WebDesign #RestaurantMarketing",
+    "platforms": [
+      "linkedin",
+      "x",
+      "instagram"
+    ],
+    "scheduledAt": "2026-12-24T11:45:30.179Z",
+    "status": "queued",
+    "createdAt": "2026-12-24T10:45:30.179Z"
+  },
+  {
+    "id": "post_sbarro_1798109164933",
+    "slug": "sbarro",
+    "businessName": "Sbarro",
+    "niche": "restaurant",
+    "city": "Chicago IL",
+    "demoUrl": "https://warriorlegacy.github.io/website-agency/demos/sbarro/index.html",
+    "caption": "🍽️ Just built a modern website redesign for Sbarro in Chicago IL! Mobile-first, fast, and designed to convert. Check it out: https://warriorlegacy.github.io/website-agency/demos/sbarro/index.html #WebDesign #RestaurantMarketing",
+    "platforms": [
+      "linkedin",
+      "x",
+      "instagram"
+    ],
+    "scheduledAt": "2026-12-24T11:46:04.934Z",
+    "status": "queued",
+    "createdAt": "2026-12-24T10:46:04.934Z"
+  },
+  {
+    "id": "post_park-place-cafe_1798109171928",
+    "slug": "park-place-cafe",
+    "businessName": "Park Place Cafe",
+    "niche": "restaurant",
+    "city": "Chicago IL",
+    "demoUrl": "https://warriorlegacy.github.io/website-agency/demos/park-place-cafe/index.html",
+    "caption": "🍽️ Just built a modern website redesign for Park Place Cafe in Chicago IL! Mobile-first, fast, and designed to convert. Check it out: https://warriorlegacy.github.io/website-agency/demos/park-place-cafe/index.html #WebDesign #RestaurantMarketing",
+    "platforms": [
+      "linkedin",
+      "x",
+      "instagram"
+    ],
+    "scheduledAt": "2026-12-24T11:46:11.928Z",
+    "status": "queued",
+    "createdAt": "2026-12-24T10:46:11.928Z"
+  },
+  {
+    "id": "post_julianne-carrara-dmd-ms-limited_1798109178550",
+    "slug": "julianne-carrara-dmd-ms-limited",
+    "businessName": "Julianne Carrara DMD MS Limited",
+    "niche": "medical",
+    "city": "Chicago IL",
+    "demoUrl": "https://warriorlegacy.github.io/website-agency/demos/julianne-carrara-dmd-ms-limited/index.html",
+    "caption": "🏥 New project spotlight: Julianne Carrara DMD MS Limited in Chicago IL got a complete website overhaul. Patient-friendly, SEO-optimized, and blazing fast: https://warriorlegacy.github.io/website-agency/demos/julianne-carrara-dmd-ms-limited/index.html #HealthcareWeb #DentalDesign",
+    "platforms": [
+      "linkedin",
+      "x",
+      "instagram"
+    ],
+    "scheduledAt": "2026-12-24T11:46:18.550Z",
+    "status": "queued",
+    "createdAt": "2026-12-24T10:46:18.550Z"
+  },
+  {
+    "id": "post_reynolds-cosmetic-dental_1798109185441",
+    "slug": "reynolds-cosmetic-dental",
+    "businessName": "Reynolds Cosmetic Dental",
+    "niche": "medical",
+    "city": "Chicago IL",
+    "demoUrl": "https://warriorlegacy.github.io/website-agency/demos/reynolds-cosmetic-dental/index.html",
+    "caption": "🏥 New project spotlight: Reynolds Cosmetic Dental in Chicago IL got a complete website overhaul. Patient-friendly, SEO-optimized, and blazing fast: https://warriorlegacy.github.io/website-agency/demos/reynolds-cosmetic-dental/index.html #HealthcareWeb #DentalDesign",
+    "platforms": [
+      "linkedin",
+      "x",
+      "instagram"
+    ],
+    "scheduledAt": "2026-12-24T11:46:25.441Z",
+    "status": "queued",
+    "createdAt": "2026-12-24T10:46:25.441Z"
+  },
+  {
+    "id": "post_advantage-dental_1798109190647",
+    "slug": "advantage-dental",
+    "businessName": "Advantage Dental",
+    "niche": "medical",
+    "city": "Chicago IL",
+    "demoUrl": "https://warriorlegacy.github.io/website-agency/demos/advantage-dental/index.html",
+    "caption": "🏥 New project spotlight: Advantage Dental in Chicago IL got a complete website overhaul. Patient-friendly, SEO-optimized, and blazing fast: https://warriorlegacy.github.io/website-agency/demos/advantage-dental/index.html #HealthcareWeb #DentalDesign",
+    "platforms": [
+      "linkedin",
+      "x",
+      "instagram"
+    ],
+    "scheduledAt": "2026-12-24T11:46:30.647Z",
+    "status": "queued",
+    "createdAt": "2026-12-24T10:46:30.647Z"
   }
 ]

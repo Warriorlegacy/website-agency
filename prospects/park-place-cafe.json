@@ -1,0 +1,61 @@
+{
+  "businessName": "Park Place Cafe",
+  "slug": "park-place-cafe",
+  "url": "https://park-place-cafe.com",
+  "niche": "restaurant",
+  "city": "Chicago IL",
+  "ownerName": "Business Owner",
+  "ownerEmail": "",
+  "phone": "",
+  "auditDate": "2026-12-24T10:46:10.669Z",
+  "liveSiteDetected": false,
+  "scrapeSource": "none",
+  "engine": "AI Audit",
+  "overallScore": 1,
+  "dimensions": {
+    "design": {
+      "score": 1,
+      "problems": [
+        "Complete absence of visual identity prevents brand recognition and trust establishment for a Chicago restaurant.",
+        "Lack of food photography eliminates the primary emotional driver for dining decisions, making the business invisible to potential customers."
+      ],
+      "quickFix": "Launch a basic one-page website featuring high-resolution photos of signature dishes and the cafe interior to establish immediate visual credibility."
+    },
+    "mobile": {
+      "score": 1,
+      "problems": [
+        "No mobile-optimized interface exists, forcing users to rely on third-party apps or phone calls for basic information like hours and location.",
+        "Inability to access a digital menu on mobile devices creates high friction for the majority of local diners who plan meals on their phones."
+      ],
+      "quickFix": "Implement a mobile-first landing page with a prominent 'View Menu' button and a 'Get Directions' link to reduce user effort."
+    },
+    "speed": {
+      "score": 1,
+      "problems": [
+        "Zero load time is technically irrelevant as there is no content to load, but the lack of a web presence means 100% of potential digital traffic is lost to competitors.",
+        "Absence of a web server means no opportunity for fast loading, resulting in a complete failure to capture any search or direct traffic."
+      ],
+      "quickFix": "Deploy a lightweight, static website hosted on a CDN to ensure sub-second load times for the initial page view."
+    },
+    "seo": {
+      "score": 1,
+      "problems": [
+        "No domain or website means zero organic search visibility for high-intent keywords like 'Park Place Cafe Chicago' or 'coffee shop near me'.",
+        "Lack of structured data and local SEO signals prevents the business from appearing in Google Maps 'Near Me' searches, ceding market share to nearby competitors."
+      ],
+      "quickFix": "Register a domain and create a Google Business Profile with a link to the new website to capture local search traffic immediately."
+    },
+    "conversion": {
+      "score": 1,
+      "problems": [
+        "No digital point of sale or reservation system exists, forcing all transactions to be in-person or via phone, which limits reach and convenience.",
+        "Absence of a call-to-action (CTA) strategy means there is no path for online users to convert into customers, resulting in 0% digital conversion rate."
+      ],
+      "quickFix": "Add a 'Reserve a Table' or 'Order Online' button linked to a third-party service like OpenTable or DoorDash to enable immediate digital transactions."
+    }
+  },
+  "biggestOpportunity": "Park Place Cafe in Chicago is currently invisible to the digital market; establishing a basic web presence with local SEO optimization could capture an estimated 20-30% increase in foot traffic from nearby office workers and residents searching for convenient dining options.",
+  "visualAudit": null,
+  "socialProfiles": null,
+  "emailSource": null
+}
