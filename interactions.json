@@ -45997,5 +45997,69 @@
     "direction": "outbound",
     "provider": "smtp",
     "timestamp": "2026-12-25T10:55:28.519Z"
+  },
+  {
+    "lead_slug": "austin-dental-works",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-25T11:13:03.694Z"
+  },
+  {
+    "lead_slug": "hammons-family-dental",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-25T11:13:03.939Z"
+  },
+  {
+    "lead_slug": "fastbraces",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-25T11:13:04.170Z"
+  },
+  {
+    "lead_slug": "lincoln-square-orthodontics",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-25T11:13:04.471Z"
+  },
+  {
+    "lead_slug": "becker-roofing-company",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-25T11:13:04.833Z"
+  },
+  {
+    "lead_slug": "julianne-carrara-dmd-ms-limited",
+    "action": "voice_call",
+    "channel": "voice_ai",
+    "direction": "outbound",
+    "provider": "ai_simulation",
+    "outcome": "demo_reviewed",
+    "duration_sec": 135,
+    "summary": "Alex pitched a pre-built website demo for Julianne Carrara DMD MS Limited for a flat $750 fee, and Jordan agreed to check out the live demo link.",
+    "transcript": "OWNER: Julianne Carrara DMD MS Limited, this is Jordan speaking. I'm right in the middle of something, so what is this about?\nALEX: Hi Jordan, I know you're busy so I'll keep it brief. I'm Alex with Apex AI Web Studio. I noticed your dental practice in Chicago has great 4.7-star reviews, but you actually don't have a website yet. I went ahead and built a complete modern website demo specifically for Dr. Carrara's practice so you can see what it looks like.\nOWNER: Oh, really? How did you even find us, and how much is a website like that going to cost me? Usually agencies charge a fortune.\nALEX: We look for top-rated local practices that are missing a digital storefront. To answer your question on cost, it's a flat $750 package with no hidden fees, and it's already fully built and ready to go. You can view the live demo right now at localhost:3030/demos/julianne-carrara-dmd-ms-limited/index.html. I can also email you the direct link if you're away from your screen.",
+    "timestamp": "2026-12-25T11:13:07.163Z"
+  },
+  {
+    "lead_slug": "jc-roof-construction-llc",
+    "action": "voice_call",
+    "channel": "voice_ai",
+    "direction": "outbound",
+    "provider": "ai_simulation",
+    "outcome": "demo_reviewed",
+    "duration_sec": 130,
+    "summary": "Alex pitched a pre-built modern website demo for JC Roof Construction for a flat $750 fee, and Jordan agreed to check out the link later that day.",
+    "transcript": "OWNER: JC Roof Construction, Jordan speaking. I'm right in the middle of a project, what is this about?\nALEX: Hi Jordan, I'm Alex with Apex AI Web Studio here in Austin. I noticed your 4.7-star rating on Google, but your current website is a bit dated and on mobile it's tough for customers to request quotes. I actually took the liberty of building a brand-new, modern mobile-friendly demo specifically for JC Roof Construction, and it's already live at localhost:3030/demos/jc-roof-construction-llc/index.html.\nOWNER: Wait, you actually built a site for us already? How much is that going to cost me? I don't have time for some crazy monthly agency retainer.\nALEX: No monthly retainer at all, Jordan. It's a flat $750 package for the complete redesign, ready to launch today. Since you're busy right now, take a look at that link whenever you get five minutes this afternoon, and I'll shoot you a quick text tomorrow to see what you think.",
+    "timestamp": "2026-12-25T11:13:09.347Z"
   }
 ]
