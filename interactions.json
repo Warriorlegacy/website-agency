@@ -46061,5 +46061,85 @@
     "summary": "Alex pitched a pre-built modern website demo for JC Roof Construction for a flat $750 fee, and Jordan agreed to check out the link later that day.",
     "transcript": "OWNER: JC Roof Construction, Jordan speaking. I'm right in the middle of a project, what is this about?\nALEX: Hi Jordan, I'm Alex with Apex AI Web Studio here in Austin. I noticed your 4.7-star rating on Google, but your current website is a bit dated and on mobile it's tough for customers to request quotes. I actually took the liberty of building a brand-new, modern mobile-friendly demo specifically for JC Roof Construction, and it's already live at localhost:3030/demos/jc-roof-construction-llc/index.html.\nOWNER: Wait, you actually built a site for us already? How much is that going to cost me? I don't have time for some crazy monthly agency retainer.\nALEX: No monthly retainer at all, Jordan. It's a flat $750 package for the complete redesign, ready to launch today. Since you're busy right now, take a look at that link whenever you get five minutes this afternoon, and I'll shoot you a quick text tomorrow to see what you think.",
     "timestamp": "2026-12-25T11:13:09.347Z"
+  },
+  {
+    "lead_slug": "la-palapa",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-25T14:28:20.055Z"
+  },
+  {
+    "lead_slug": "chinatown",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-25T14:28:20.327Z"
+  },
+  {
+    "lead_slug": "thundercloud-subs",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-25T14:28:20.715Z"
+  },
+  {
+    "lead_slug": "lou-malnatis-pizzeria",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-25T14:28:21.578Z"
+  },
+  {
+    "lead_slug": "austin-dental-works",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-25T14:28:21.873Z"
+  },
+  {
+    "lead_slug": "hammons-family-dental",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-25T14:28:22.093Z"
+  },
+  {
+    "lead_slug": "fastbraces",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-25T14:28:22.401Z"
+  },
+  {
+    "lead_slug": "lincoln-square-orthodontics",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-25T14:28:22.635Z"
+  },
+  {
+    "lead_slug": "becker-roofing-company",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-25T14:28:22.858Z"
+  },
+  {
+    "lead_slug": "krosno-inc",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-25T14:28:24.440Z"
   }
 ]
