@@ -45862,5 +45862,140 @@
     "direction": "internal",
     "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
     "timestamp": "2026-12-25T03:44:45.327Z"
+  },
+  {
+    "lead_slug": "la-palapa",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-25T10:55:07.450Z"
+  },
+  {
+    "lead_slug": "clark-street-dog",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-25T10:55:08.469Z"
+  },
+  {
+    "lead_slug": "lou-malnatis-pizzeria",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-25T10:55:08.757Z"
+  },
+  {
+    "lead_slug": "austin-dental-works",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-25T10:55:09.033Z"
+  },
+  {
+    "lead_slug": "hammons-family-dental",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-25T10:55:09.317Z"
+  },
+  {
+    "lead_slug": "fastbraces",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-25T10:55:09.618Z"
+  },
+  {
+    "lead_slug": "lincoln-square-orthodontics",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-25T10:55:09.975Z"
+  },
+  {
+    "lead_slug": "becker-roofing-company",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-25T10:55:10.257Z"
+  },
+  {
+    "lead_slug": "new-york-bagel-deli",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-25T10:55:13.228Z"
+  },
+  {
+    "lead_slug": "dr-fred-purcell-general-dentistry",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-25T10:55:16.236Z"
+  },
+  {
+    "lead_slug": "dentalworks",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-25T10:55:16.542Z"
+  },
+  {
+    "lead_slug": "benjamin-moore-paints",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-25T10:55:17.739Z"
+  },
+  {
+    "lead_slug": "jc-roof-construction-llc",
+    "action": "audit",
+    "channel": "system",
+    "result": "Score: 5.4/10",
+    "timestamp": "2026-12-25T10:55:20.238Z"
+  },
+  {
+    "lead_slug": "jc-roof-construction-llc",
+    "action": "generate_mvp",
+    "channel": "system",
+    "result": "/demos/jc-roof-construction-llc/index.html",
+    "timestamp": "2026-12-25T10:55:20.272Z"
+  },
+  {
+    "lead_slug": "jc-roof-construction-llc",
+    "action": "draft_outreach",
+    "channel": "system",
+    "timestamp": "2026-12-25T10:55:27.470Z"
+  },
+  {
+    "lead_slug": "jc-roof-construction-llc",
+    "channel": "email",
+    "direction": "outbound",
+    "action": "send_email",
+    "provider": "smtp",
+    "messageId": "smtp-1798196128497",
+    "to": "error-lite+49f7@duckduckgo.com",
+    "subject": "Quick redesign idea for JC Roof Construction LLC",
+    "timestamp": "2026-12-25T10:55:28.505Z"
+  },
+  {
+    "lead_slug": "jc-roof-construction-llc",
+    "action": "send_email",
+    "channel": "email",
+    "direction": "outbound",
+    "provider": "smtp",
+    "timestamp": "2026-12-25T10:55:28.519Z"
   }
 ]

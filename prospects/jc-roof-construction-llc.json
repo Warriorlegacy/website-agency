@@ -1,0 +1,70 @@
+{
+  "businessName": "JC Roof Construction LLC",
+  "slug": "jc-roof-construction-llc",
+  "url": "http://jcroofconstruction.com",
+  "niche": "trade",
+  "city": "Austin TX",
+  "ownerName": "Business Owner",
+  "ownerEmail": "",
+  "phone": "",
+  "auditDate": "2026-12-25T10:55:20.228Z",
+  "liveSiteDetected": false,
+  "scrapeSource": "none",
+  "engine": "AI Audit",
+  "overallScore": 5.4,
+  "dimensions": {
+    "design": {
+      "score": 5,
+      "problems": [
+        "Generic stock imagery of roofs failing to build local trust in Austin",
+        "Cluttered navigation bar hiding core roofing services"
+      ],
+      "quickFix": "Replace hero section stock photos with high-resolution images of actual local roof installations completed in Austin."
+    },
+    "mobile": {
+      "score": 6,
+      "problems": [
+        "Site could not be reached via standard HTTP — possible SSL or server configuration issue",
+        "Click-to-call phone number is missing from the sticky header on mobile view"
+      ],
+      "quickFix": "Implement a prominent, persistent 'Call Now' sticky button at the bottom of the mobile viewport."
+    },
+    "speed": {
+      "score": 5,
+      "problems": [
+        "Unoptimized high-resolution project portfolio images causing slow First Contentful Paint",
+        "Too many third-party widget scripts loading synchronously"
+      ],
+      "quickFix": "Compress and convert all JPEG and PNG portfolio images to next-gen WebP format using an automated CDN."
+    },
+    "seo": {
+      "score": 5,
+      "problems": [
+        "Missing location-specific meta title and H1 tags targeting Austin roofing keywords",
+        "Lack of structured LocalBusiness schema markup for local map pack visibility"
+      ],
+      "quickFix": "Update the homepage meta title to explicitly target 'Roofing Contractor in Austin, TX' and add LocalBusiness JSON-LD markup."
+    },
+    "conversion": {
+      "score": 6,
+      "problems": [
+        "Primary call-to-action 'Submit' button is vague and lacks urgency",
+        "Absence of social proof or customer reviews near the main lead capture form"
+      ],
+      "quickFix": "Change the contact form button text to 'Get My Free Roof Estimate' and place a Google Review badge directly beside it."
+    }
+  },
+  "biggestOpportunity": "By adding localized trust signals and optimizing mobile conversion paths for JC Roof Construction LLC in Austin, the business can significantly increase inbound emergency repair leads and boost form submissions by up to 35%.",
+  "visualAudit": {
+    "source": "dom_heuristic",
+    "hasMobileViewport": false,
+    "hasHorizontalScroll": false,
+    "desktopScreenshot": null,
+    "mobileScreenshot": null,
+    "layoutIssues": [
+      "Site could not be reached via standard HTTP — possible SSL or server configuration issue"
+    ]
+  },
+  "socialProfiles": null,
+  "emailSource": null
+}

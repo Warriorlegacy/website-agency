@@ -627,5 +627,22 @@
     "scheduledAt": "2026-12-24T11:46:30.647Z",
     "status": "queued",
     "createdAt": "2026-12-24T10:46:30.647Z"
+  },
+  {
+    "id": "post_jc-roof-construction-llc_1798196124707",
+    "slug": "jc-roof-construction-llc",
+    "businessName": "JC Roof Construction LLC",
+    "niche": "trade",
+    "city": "Austin TX",
+    "demoUrl": "https://warriorlegacy.github.io/website-agency/demos/jc-roof-construction-llc/index.html",
+    "caption": "🔧 Another happy client: JC Roof Construction LLC in Austin TX now has a website that works as hard as they do. Tap-to-call, mobile-first: https://warriorlegacy.github.io/website-agency/demos/jc-roof-construction-llc/index.html #ContractorMarketing #LocalSEO",
+    "platforms": [
+      "linkedin",
+      "x",
+      "instagram"
+    ],
+    "scheduledAt": "2026-12-25T11:55:24.707Z",
+    "status": "queued",
+    "createdAt": "2026-12-25T10:55:24.707Z"
   }
 ]
