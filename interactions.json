@@ -46141,5 +46141,120 @@
     "direction": "internal",
     "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
     "timestamp": "2026-12-25T14:28:24.440Z"
+  },
+  {
+    "lead_slug": "la-palapa",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-25T18:01:50.188Z"
+  },
+  {
+    "lead_slug": "chinatown",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-25T18:01:50.491Z"
+  },
+  {
+    "lead_slug": "clark-street-dog",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-25T18:01:51.242Z"
+  },
+  {
+    "lead_slug": "lou-malnatis-pizzeria",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-25T18:01:51.619Z"
+  },
+  {
+    "lead_slug": "austin-dental-works",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-25T18:01:52.103Z"
+  },
+  {
+    "lead_slug": "hammons-family-dental",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-25T18:01:52.349Z"
+  },
+  {
+    "lead_slug": "fastbraces",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-25T18:01:52.626Z"
+  },
+  {
+    "lead_slug": "lincoln-square-orthodontics",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-25T18:01:52.956Z"
+  },
+  {
+    "lead_slug": "becker-roofing-company",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-25T18:01:53.270Z"
+  },
+  {
+    "lead_slug": "krosno-inc",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-25T18:01:53.937Z"
+  },
+  {
+    "lead_slug": "freshworks-dental-studio",
+    "action": "move_to_nurture",
+    "channel": "system",
+    "reason": "The lead has received 2 outbound touches with no reply and has exceeded the maximum follow-up limit based on the rules.",
+    "timestamp": "2026-12-25T18:01:58.860Z"
+  },
+  {
+    "lead_slug": "plumbers-of-miami",
+    "action": "move_to_nurture",
+    "channel": "system",
+    "reason": "The lead has 3 total outbound touches with no reply, which meets the rule to transition to nurture.",
+    "timestamp": "2026-12-25T18:02:02.235Z"
+  },
+  {
+    "lead_slug": "kc-dental",
+    "action": "move_to_nurture",
+    "channel": "system",
+    "reason": "Lead has received 3 outbound touches (2 emails, 1 voice call) with no recorded reply or meeting scheduled. Per the rule 'If 3+ touches with no reply, move to nurture', the lead should be moved to the nurture track.",
+    "timestamp": "2026-12-25T18:02:02.725Z"
+  },
+  {
+    "lead_slug": "flossy-smiles-dental-implants-esthetics-dr-gio",
+    "action": "move_to_nurture",
+    "channel": "system",
+    "reason": "The lead has received 3 total outbound touches with no reply, which meets the rule threshold to move the lead to nurture.",
+    "timestamp": "2026-12-25T18:02:06.712Z"
+  },
+  {
+    "lead_slug": "j-kim-dental-ltd",
+    "action": "move_to_nurture",
+    "channel": "system",
+    "reason": "The lead has received 3 outbound touches with no reply, which meets the criteria to transition to the nurture stage according to the rules.",
+    "timestamp": "2026-12-25T18:02:07.553Z"
   }
 ]
