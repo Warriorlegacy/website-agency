@@ -47672,5 +47672,116 @@
     "direction": "internal",
     "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
     "timestamp": "2026-12-29T04:03:32.008Z"
+  },
+  {
+    "lead_slug": "la-palapa",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-29T11:24:39.086Z"
+  },
+  {
+    "lead_slug": "chinatown",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-29T11:24:39.372Z"
+  },
+  {
+    "lead_slug": "clark-street-dog",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-29T11:24:39.960Z"
+  },
+  {
+    "lead_slug": "lou-malnatis-pizzeria",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-29T11:24:40.248Z"
+  },
+  {
+    "lead_slug": "austin-dental-works",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-29T11:24:40.473Z"
+  },
+  {
+    "lead_slug": "fastbraces",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-29T11:24:41.126Z"
+  },
+  {
+    "lead_slug": "lincoln-square-orthodontics",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-29T11:24:41.396Z"
+  },
+  {
+    "lead_slug": "becker-roofing-company",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-29T11:24:41.828Z"
+  },
+  {
+    "lead_slug": "krosno-inc",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-29T11:24:42.690Z"
+  },
+  {
+    "lead_slug": "austin-air-duct-cleaning",
+    "action": "audit",
+    "channel": "system",
+    "result": "Score: 5.2/10",
+    "timestamp": "2026-12-29T11:25:14.906Z"
+  },
+  {
+    "lead_slug": "austin-air-duct-cleaning",
+    "action": "generate_mvp",
+    "channel": "system",
+    "result": "/demos/austin-air-duct-cleaning/index.html",
+    "timestamp": "2026-12-29T11:25:14.938Z"
+  },
+  {
+    "lead_slug": "austin-air-duct-cleaning",
+    "action": "draft_outreach",
+    "channel": "system",
+    "timestamp": "2026-12-29T11:25:19.725Z"
+  },
+  {
+    "lead_slug": "austin-air-duct-cleaning",
+    "channel": "email",
+    "direction": "outbound",
+    "action": "send_email",
+    "provider": "smtp",
+    "messageId": "smtp-1798543520529",
+    "to": "error-lite+e257@duckduckgo.com",
+    "subject": "Quick redesign idea for Austin Air Duct Cleaning",
+    "timestamp": "2026-12-29T11:25:20.535Z"
+  },
+  {
+    "lead_slug": "austin-air-duct-cleaning",
+    "action": "send_email",
+    "channel": "email",
+    "direction": "outbound",
+    "provider": "smtp",
+    "timestamp": "2026-12-29T11:25:20.546Z"
   }
 ]

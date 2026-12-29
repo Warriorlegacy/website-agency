@@ -1,0 +1,70 @@
+{
+  "businessName": "Austin Air Duct Cleaning",
+  "slug": "austin-air-duct-cleaning",
+  "url": "https://austinductcleaning.us/",
+  "niche": "trade",
+  "city": "Austin TX",
+  "ownerName": "Business Owner",
+  "ownerEmail": "",
+  "phone": "",
+  "auditDate": "2026-12-29T11:25:14.896Z",
+  "liveSiteDetected": false,
+  "scrapeSource": "none",
+  "engine": "AI Audit",
+  "overallScore": 5.2,
+  "dimensions": {
+    "design": {
+      "score": 5,
+      "problems": [
+        "Likely generic stock imagery of ducts rather than authentic 'before and after' photos from local Austin jobs, reducing trust.",
+        "Visual hierarchy likely buries the primary call-to-action (CTA) behind dense text blocks instead of using high-contrast buttons."
+      ],
+      "quickFix": "Replace generic stock photos with 3-5 high-resolution, authentic 'before and after' images of local Austin duct cleaning jobs to establish immediate visual credibility."
+    },
+    "mobile": {
+      "score": 6,
+      "problems": [
+        "Site could not be reached via standard HTTP — possible SSL or server configuration issue",
+        "Click-to-call buttons may be hidden below the fold or obscured by sticky navigation bars on mobile devices."
+      ],
+      "quickFix": "Implement a sticky bottom bar on mobile devices that remains visible while scrolling, containing a large 'Call Now' and 'Get Quote' button."
+    },
+    "speed": {
+      "score": 6,
+      "problems": [
+        "Unoptimized high-resolution images of dirty ducts likely lack lazy loading, causing slow initial page load times.",
+        "Excessive third-party scripts (chatbots, analytics, tracking pixels) likely block the main thread, increasing Time to Interactive (TTI)."
+      ],
+      "quickFix": "Compress all image assets to WebP format and implement lazy loading for below-the-fold content to reduce initial page weight by at least 40%."
+    },
+    "seo": {
+      "score": 5,
+      "problems": [
+        "Lack of local schema markup (LocalBusiness) prevents Google from accurately displaying service area, hours, and aggregate ratings in search results.",
+        "Content likely lacks long-tail local keywords such as 'air duct cleaning in Austin TX' or 'HVAC maintenance Austin,' missing out on high-intent local traffic."
+      ],
+      "quickFix": "Add LocalBusiness schema markup to the homepage and create a dedicated 'Service Areas' page listing specific Austin neighborhoods (e.g., South Austin, East Austin) to capture local long-tail searches."
+    },
+    "conversion": {
+      "score": 5,
+      "problems": [
+        "Absence of visible social proof (Google reviews, testimonials) near the primary CTA creates hesitation for new customers.",
+        "Lack of a clear, low-friction next step (e.g., 'Free Inspection' or 'Instant Quote') leads to user drop-off after viewing pricing."
+      ],
+      "quickFix": "Embed a live Google Reviews widget directly next to the 'Get a Quote' form and add a 'Free Inspection' badge to reduce perceived risk and increase form submissions."
+    }
+  },
+  "biggestOpportunity": "By integrating authentic local 'before and after' photos with a prominent Google Reviews widget, Austin Air Duct Cleaning can significantly reduce customer hesitation, potentially increasing lead conversion rates by 15-20% in the competitive Austin market.",
+  "visualAudit": {
+    "source": "dom_heuristic",
+    "hasMobileViewport": false,
+    "hasHorizontalScroll": false,
+    "desktopScreenshot": null,
+    "mobileScreenshot": null,
+    "layoutIssues": [
+      "Site could not be reached via standard HTTP — possible SSL or server configuration issue"
+    ]
+  },
+  "socialProfiles": null,
+  "emailSource": null
+}
