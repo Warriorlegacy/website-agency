@@ -47867,5 +47867,106 @@
     "summary": "Alex successfully pitched a pre-built website demo for Austin Air Duct Cleaning for a flat $750 package, and Jordan agreed to check out the link.",
     "transcript": "OWNER: Hello, this is Jordan. I'm actually right in the middle of dispatching crews, so I'm pretty busy—what is this call about?\nALEX: Hi Jordan, I totally understand you're swamped. I'm Alex with Apex AI Web Studio. I was checking out Austin Air Duct Cleaning online, noticed your great 4.7-star reviews, and actually took the liberty of building a brand-new, modern mobile-friendly website demo for your business already at http://localhost:3030/demos/austin-air-duct-cleaning/index.html.\nOWNER: Wait, you already built a demo? How much is something like that going to cost me? Usually agencies charge thousands upfront.\nALEX: No hidden fees or huge retainers, Jordan. It's a flat $750 package for the complete redesign, ready to convert your local Austin traffic. Since you're busy right now, do you mind clicking that link to check out the live demo, and I can follow up in ten minutes to hear your thoughts?",
     "timestamp": "2026-12-29T14:09:29.240Z"
+  },
+  {
+    "lead_slug": "la-palapa",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-29T15:34:01.357Z"
+  },
+  {
+    "lead_slug": "chinatown",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-29T15:34:02.120Z"
+  },
+  {
+    "lead_slug": "clark-street-dog",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-29T15:34:03.350Z"
+  },
+  {
+    "lead_slug": "lou-malnatis-pizzeria",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-29T15:34:03.798Z"
+  },
+  {
+    "lead_slug": "austin-dental-works",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-29T15:34:04.142Z"
+  },
+  {
+    "lead_slug": "hammons-family-dental",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-29T15:34:04.523Z"
+  },
+  {
+    "lead_slug": "fastbraces",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-29T15:34:05.052Z"
+  },
+  {
+    "lead_slug": "lincoln-square-orthodontics",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-29T15:34:05.364Z"
+  },
+  {
+    "lead_slug": "becker-roofing-company",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-29T15:34:05.702Z"
+  },
+  {
+    "lead_slug": "krosno-inc",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-29T15:34:07.319Z"
+  },
+  {
+    "lead_slug": "new-york-bagel-deli",
+    "action": "move_to_nurture",
+    "channel": "system",
+    "reason": "The lead has 3 total outbound touches with no reply, which meets the rule to move to nurture.",
+    "timestamp": "2026-12-29T15:34:08.526Z"
+  },
+  {
+    "lead_slug": "dentalworks",
+    "action": "move_to_nurture",
+    "channel": "system",
+    "reason": "The lead has received 3 total outbound touches without a reply, meeting the rule threshold to move to nurture.",
+    "timestamp": "2026-12-29T15:34:09.243Z"
+  },
+  {
+    "lead_slug": "benjamin-moore-paints",
+    "action": "move_to_nurture",
+    "channel": "system",
+    "reason": "Total outbound touches have reached 3 with no reply, meeting the rule threshold to move the lead to nurture.",
+    "timestamp": "2026-12-29T15:34:11.410Z"
   }
 ]
