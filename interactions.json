@@ -47783,5 +47783,89 @@
     "direction": "outbound",
     "provider": "smtp",
     "timestamp": "2026-12-29T11:25:20.546Z"
+  },
+  {
+    "lead_slug": "la-palapa",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-29T14:09:23.597Z"
+  },
+  {
+    "lead_slug": "clark-street-dog",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-29T14:09:24.801Z"
+  },
+  {
+    "lead_slug": "lou-malnatis-pizzeria",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-29T14:09:25.265Z"
+  },
+  {
+    "lead_slug": "austin-dental-works",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-29T14:09:25.481Z"
+  },
+  {
+    "lead_slug": "hammons-family-dental",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-29T14:09:25.728Z"
+  },
+  {
+    "lead_slug": "fastbraces",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-29T14:09:25.964Z"
+  },
+  {
+    "lead_slug": "lincoln-square-orthodontics",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-29T14:09:26.183Z"
+  },
+  {
+    "lead_slug": "becker-roofing-company",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-29T14:09:26.530Z"
+  },
+  {
+    "lead_slug": "krosno-inc",
+    "action": "send_blocked",
+    "channel": "email",
+    "direction": "internal",
+    "reason": "missing: at least 2 numbered concrete fixes; a second concrete fix (value-first framing)",
+    "timestamp": "2026-12-29T14:09:27.400Z"
+  },
+  {
+    "lead_slug": "austin-air-duct-cleaning",
+    "action": "voice_call",
+    "channel": "voice_ai",
+    "direction": "outbound",
+    "provider": "ai_simulation",
+    "outcome": "demo_reviewed",
+    "duration_sec": 115,
+    "summary": "Alex successfully pitched a pre-built website demo for Austin Air Duct Cleaning for a flat $750 package, and Jordan agreed to check out the link.",
+    "transcript": "OWNER: Hello, this is Jordan. I'm actually right in the middle of dispatching crews, so I'm pretty busy—what is this call about?\nALEX: Hi Jordan, I totally understand you're swamped. I'm Alex with Apex AI Web Studio. I was checking out Austin Air Duct Cleaning online, noticed your great 4.7-star reviews, and actually took the liberty of building a brand-new, modern mobile-friendly website demo for your business already at http://localhost:3030/demos/austin-air-duct-cleaning/index.html.\nOWNER: Wait, you already built a demo? How much is something like that going to cost me? Usually agencies charge thousands upfront.\nALEX: No hidden fees or huge retainers, Jordan. It's a flat $750 package for the complete redesign, ready to convert your local Austin traffic. Since you're busy right now, do you mind clicking that link to check out the live demo, and I can follow up in ten minutes to hear your thoughts?",
+    "timestamp": "2026-12-29T14:09:29.240Z"
   }
 ]
