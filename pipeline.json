@@ -1,18 +1,18 @@
 {
   "agency_name": "Apex AI Web Studio",
   "version": "1.0.0",
-  "last_updated": "2026-12-29T04:03:32.112Z",
+  "last_updated": "2026-12-29T11:25:20.552Z",
   "pipeline_summary": {
-    "total_prospects": 58,
+    "total_prospects": 59,
     "discovered": 0,
     "audited": 0,
     "demo_generated": 0,
     "outreach_drafted": 0,
-    "contacted": 5,
+    "contacted": 6,
     "meeting_scheduled": 11,
     "closed_won": 0,
     "closed_lost": 42,
-    "pipeline_value_usd": 24000
+    "pipeline_value_usd": 25500
   },
   "prospects": [
     {
@@ -1242,6 +1242,28 @@
       "demoPath": "/demos/jc-roof-construction-llc/index.html",
       "overallScore": 5.4,
       "outreachPath": "/outreach/jc-roof-construction-llc.md"
+    },
+    {
+      "slug": "austin-air-duct-cleaning",
+      "businessName": "Austin Air Duct Cleaning",
+      "url": "https://austinductcleaning.us/",
+      "phone": "+1-512-354-2780",
+      "address": "507 Sabine Street, Austin TX",
+      "city": "Austin TX",
+      "niche": "trade",
+      "rating": null,
+      "reviewCount": null,
+      "ownerName": "Business Owner",
+      "ownerEmail": "error-lite+e257@duckduckgo.com",
+      "ownerEmailSource": "https://duckduckgo.com/html/?q=%22Austin%20Air%20Duct%20Cleaning%22%20Austin%20TX%20email",
+      "stage": "CONTACTED",
+      "source": "osm_overpass_live",
+      "opportunityHook": "Website unreachable: This operation was aborted",
+      "createdAt": "2026-12-29T11:24:25.779Z",
+      "lastAction": "2026-12-29T11:25:20.541Z",
+      "demoPath": "/demos/austin-air-duct-cleaning/index.html",
+      "overallScore": 5.2,
+      "outreachPath": "/outreach/austin-air-duct-cleaning.md"
     }
   ]
 }
