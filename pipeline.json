@@ -1,18 +1,18 @@
 {
   "agency_name": "Apex AI Web Studio",
   "version": "1.0.0",
-  "last_updated": "2026-12-31T11:20:49.531Z",
+  "last_updated": "2026-12-31T15:00:31.533Z",
   "pipeline_summary": {
     "total_prospects": 59,
     "discovered": 0,
     "audited": 0,
     "demo_generated": 0,
     "outreach_drafted": 0,
-    "contacted": 1,
+    "contacted": 0,
     "meeting_scheduled": 11,
     "closed_won": 0,
-    "closed_lost": 47,
-    "pipeline_value_usd": 18000
+    "closed_lost": 48,
+    "pipeline_value_usd": 16500
   },
   "prospects": [
     {
@@ -1256,11 +1256,11 @@
       "ownerName": "Business Owner",
       "ownerEmail": "error-lite+e257@duckduckgo.com",
       "ownerEmailSource": "https://duckduckgo.com/html/?q=%22Austin%20Air%20Duct%20Cleaning%22%20Austin%20TX%20email",
-      "stage": "CONTACTED",
+      "stage": "CLOSED_LOST",
       "source": "osm_overpass_live",
       "opportunityHook": "Website unreachable: This operation was aborted",
       "createdAt": "2026-12-29T11:24:25.779Z",
-      "lastAction": "2026-12-29T11:25:20.541Z",
+      "lastAction": "2026-12-31T15:00:31.524Z",
       "demoPath": "/demos/austin-air-duct-cleaning/index.html",
       "overallScore": 5.2,
       "outreachPath": "/outreach/austin-air-duct-cleaning.md"
